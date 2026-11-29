@@ -70,10 +70,21 @@ def load_faiss_index(index_dir: str = FAISS_INDEX_DIR):
     return index, chunks
 
 
-def retrieve(query: str, k: int = TOP_K, index_dir: str = FAISS_INDEX_DIR) -> list:
-    index, chunks = load_faiss_index(index_dir)
+_RESOURCE_CACHE = {}
 
-    model = SentenceTransformer(EMBEDDING_MODEL)
+
+def get_resources(index_dir: str = FAISS_INDEX_DIR) -> tuple:
+    key = os.path.abspath(index_dir)
+    if key not in _RESOURCE_CACHE:
+        index, chunks = load_faiss_index(index_dir)
+        model = SentenceTransformer(EMBEDDING_MODEL)
+        _RESOURCE_CACHE[key] = (index, chunks, model)
+    return _RESOURCE_CACHE[key]
+
+
+def retrieve(query: str, k: int = TOP_K, index_dir: str = FAISS_INDEX_DIR) -> list:
+    index, chunks, model = get_resources(index_dir)
+
     query_embedding = model.encode([query])
     faiss.normalize_L2(query_embedding)
 
