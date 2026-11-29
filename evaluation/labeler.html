@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAG Labeling Sheet — Run 1</title>
+<style>
+  :root {
+    --bg: #f5f7fb;
+    --card: #ffffff;
+    --ink: #1f2937;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --base: #6b7280;
+    --plain: #2563eb;
+    --pe: #059669;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+  }
+  header {
+    padding: 20px 24px 12px;
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  h1 { margin: 0 0 4px; font-size: 20px; }
+  .sub { margin: 0 0 12px; color: var(--muted); font-size: 13px; }
+  code { background: #f3f4f6; padding: 1px 5px; border-radius: 4px; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  button, .btn {
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--ink);
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    cursor: pointer;
+  }
+  button:hover, .btn:hover { background: #f3f4f6; }
+  button:disabled { opacity: .5; cursor: not-allowed; }
+  .btn input { display: none; }
+  .status { margin-top: 8px; font-size: 12px; color: var(--muted); }
+  main { padding: 20px 24px 60px; max-width: 1200px; margin: 0 auto; }
+  .rubric {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 10px 14px;
+    margin-bottom: 16px;
+    font-size: 13px;
+  }
+  .rubric summary { cursor: pointer; font-weight: 600; }
+  .rubric ul { margin: 8px 0 0; padding-left: 20px; }
+  .rubric li { margin: 4px 0; }
+  .nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    margin: 12px 0;
+  }
+  .progress { font-size: 13px; color: var(--muted); }
+  .query {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 14px;
+  }
+  .qmeta { font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+  .query h2 { margin: 0 0 10px; font-size: 18px; }
+  .gold {
+    font-size: 13px;
+    background: #f9fafb;
+    border-left: 3px solid #9ca3af;
+    padding: 8px 10px;
+    border-radius: 4px;
+    margin-top: 6px;
+  }
+  .gold-src { font-size: 12px; color: var(--muted); margin-top: 4px; }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 14px;
+  }
+  .card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--base);
+    border-radius: 10px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .card.plain_rag { border-top-color: var(--plain); }
+  .card.rag_pe { border-top-color: var(--pe); }
+  .card-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .badge {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #f3f4f6;
+  }
+  .badge.plain_rag { background: #dbeafe; color: #1e40af; }
+  .badge.rag_pe { background: #d1fae5; color: #065f46; }
+  .src { font-size: 11px; color: var(--muted); }
+  .answer {
+    font-size: 13px;
+    line-height: 1.45;
+    white-space: pre-wrap;
+    background: #f9fafb;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 10px;
+    max-height: 260px;
+    overflow: auto;
+  }
+  .scores {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+  }
+  .field { display: flex; flex-direction: column; gap: 4px; }
+  .field label {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: .03em;
+  }
+  .field select, .field input, .field textarea {
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 6px 8px;
+    font-size: 13px;
+    font-family: inherit;
+    background: #fff;
+  }
+  .field textarea { resize: vertical; }
+  .notes { grid-column: 1 / -1; }
+  .bottom { margin-top: 16px; }
+  .empty { color: var(--muted); text-align: center; padding: 40px; }
+  @media (max-width: 700px) {
+    .scores { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>RAG Labeling Sheet — Run 1</h1>
+  <p class="sub">Load <code>evaluation/labeling_sheet.csv</code>, label each answer, then download the filled CSV. Scores autosave in this browser.</p>
+  <div class="toolbar">
+    <label class="btn">Load CSV<input type="file" id="csvFile" accept=".csv"></label>
+    <button id="exportBtn" disabled>Download labeled CSV</button>
+    <button id="saveProgressBtn" disabled>Save progress (.json)</button>
+    <label class="btn">Load progress<input type="file" id="progressFile" accept=".json"></label>
+    <button id="clearBtn">Clear saved progress</button>
+  </div>
+  <div id="status" class="status">No file loaded.</div>
+</header>
+<main>
+  <details class="rubric">
+    <summary>Scoring rubric (click to expand)</summary>
+    <ul>
+      <li><strong>Correctness 0–2:</strong> 2 = matches gold; a clear out-of-KB refusal = 2. 1 = partial. 0 = wrong, refuses an in-KB question, or gives a specific answer to an out-of-KB question.</li>
+      <li><strong>Relevance 0–2:</strong> 2 = directly addresses; 1 = partial; 0 = off-topic. Truth is judged separately.</li>
+      <li><strong>Grounding 0–2 (RAG only):</strong> 2 = all factual claims supported by retrieved sources; 1 = minor unsupported; 0 = key claims unsupported. Baseline = N/A.</li>
+      <li><strong>Hallucination 0/1:</strong> 1 = any specific unsupported claim (number, fee, date, policy, facility, document). Generic “contact the office” advice is not a hallucination.</li>
+      <li>Plausible-sounding is not correct. A partially correct answer can still be hallucinated.</li>
+    </ul>
+  </details>
+  <div id="app"></div>
+</main>
+<script>
+const CONDITION_ORDER = ['baseline', 'plain_rag', 'rag_pe'];
+const CONDITION_LABELS = {
+  baseline: 'Baseline (no RAG)',
+  plain_rag: 'Plain RAG',
+  rag_pe: 'RAG + Prompt Engineering'
+};
+const EVAL_FIELDS = ['correctness_0_2', 'relevance_0_2', 'grounding_0_2', 'hallucination_0_1', 'notes'];
+
+let header = [];
+let data = [];
+let groups = [];
+let current = 0;
+let storageKey = 'rag_labeler_v1';
+
+const csvFile = document.getElementById('csvFile');
+const progressFile = document.getElementById('progressFile');
+const exportBtn = document.getElementById('exportBtn');
+const saveProgressBtn = document.getElementById('saveProgressBtn');
+const clearBtn = document.getElementById('clearBtn');
+const statusEl = document.getElementById('status');
+
+csvFile.addEventListener('change', e => {
+  const file = e.target.files[0];
+  if (file) loadCSV(file);
+});
+progressFile.addEventListener('change', e => {
+  const file = e.target.files[0];
+  if (file) loadProgress(file);
+});
+exportBtn.addEventListener('click', exportCSV);
+saveProgressBtn.addEventListener('click', saveProgress);
+clearBtn.addEventListener('click', clearProgress);
+
+document.addEventListener('keydown', e => {
+  if (['TEXTAREA', 'SELECT', 'INPUT'].includes(e.target.tagName)) return;
+  if (e.key === 'ArrowLeft' && current > 0) { current--; render(); }
+  if (e.key === 'ArrowRight' && current < groups.length - 1) { current++; render(); }
+});
+
+function setStatus(msg) {
+  statusEl.textContent = msg;
+}
+
+function parseCSV(text) {
+  if (text.charCodeAt(0) === 0xFEFF) text = text.slice(1);
+  const rows = [];
+  let row = [];
+  let field = '';
+  let inQuotes = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (inQuotes) {
+      if (ch === '"') {
+        if (text[i + 1] === '"') {
+          field += '"';
+          i++;
+        } else {
+          inQuotes = false;
+        }
+      } else {
+        field += ch;
+      }
+    } else {
+      if (ch === '"') {
+        inQuotes = true;
+      } else if (ch === ',') {
+        row.push(field);
+        field = '';
+      } else if (ch === '\n') {
+        row.push(field);
+        rows.push(row);
+        row = [];
+        field = '';
+      } else if (ch === '\r') {
+        // ignore CR outside quotes
+      } else {
+        field += ch;
+      }
+    }
+  }
+  if (field !== '' || row.length > 0) {
+    row.push(field);
+    rows.push(row);
+  }
+  return rows;
+}
+
+function loadCSV(file) {
+  const reader = new FileReader();
+  reader.onload = e => {
+    try {
+      const rows = parseCSV(e.target.result);
+      if (!rows.length) throw new Error('CSV is empty.');
+      header = rows[0];
+      data = rows.slice(1)
+        .filter(r => r.some(c => String(c).trim() !== ''))
+        .map(r => {
+          const obj = {};
+          header.forEach((h, i) => {
+            obj[h] = r[i] !== undefined ? r[i] : '';
+          });
+          return obj;
+        });
+      if (!header.includes('query_id') || !header.includes('condition')) {
+        throw new Error('This does not look like the labeling sheet (missing query_id/condition).');
+      }
+      buildGroups();
+      current = 0;
+      storageKey = 'rag_labeler_v1_' + file.name;
+      restoreLocal();
+      exportBtn.disabled = false;
+      saveProgressBtn.disabled = false;
+      render();
+      setStatus(`Loaded ${data.length} rows / ${groups.length} queries from ${file.name}.`);
+    } catch (err) {
+      alert('Could not load CSV: ' + err.message);
+    }
+  };
+  reader.readAsText(file, 'UTF-8');
+}
+
+function buildGroups() {
+  const map = new Map();
+  for (const row of data) {
+    const qid = String(row.query_id);
+    if (!map.has(qid)) map.set(qid, []);
+    map.get(qid).push(row);
+  }
+  groups = [...map.entries()]
+    .sort((a, b) => Number(a[0]) - Number(b[0]))
+    .map(([qid, rows]) => ({
+      query_id: qid,
+      rows: rows.slice().sort((a, b) =>
+        CONDITION_ORDER.indexOf(a.condition) - CONDITION_ORDER.indexOf(b.condition)
+      )
+    }));
+}
+
+function rowComplete(row) {
+  const required = ['correctness_0_2', 'relevance_0_2', 'hallucination_0_1'];
+  if (row.condition !== 'baseline') required.push('grounding_0_2');
+  return required.every(f => String(row[f] || '').trim() !== '');
+}
+
+function countLabeledRows() {
+  return data.filter(rowComplete).length;
+}
+
+function countCompleteQueries() {
+  return groups.filter(g => g.rows.every(rowComplete)).length;
+}
+
+function progressText() {
+  return `Query ${current + 1} of ${groups.length} &nbsp;|&nbsp; Labeled rows: ${countLabeledRows()}/${data.length} &nbsp;|&nbsp; Complete queries: ${countCompleteQueries()}/${groups.length}`;
+}
+
+function render() {
+  const app = document.getElementById('app');
+  if (!groups.length) {
+    app.innerHTML = '<p class="empty">Load <code>evaluation/labeling_sheet.csv</code> to begin.</p>';
+    return;
+  }
+  const group = groups[current];
+  const first = group.rows[0];
+  app.innerHTML = `
+    <div class="nav">
+      <button id="prevBtn" ${current === 0 ? 'disabled' : ''}>← Previous</button>
+      <div class="progress">${progressText()}</div>
+      <button id="nextBtn" ${current === groups.length - 1 ? 'disabled' : ''}>Next →</button>
+    </div>
+    <div class="query">
+      <div class="qmeta">Query ID ${escapeHtml(group.query_id)} · ${escapeHtml(first.category)} · answer_in_kb: ${escapeHtml(first.answer_in_kb)}</div>
+      <h2>${escapeHtml(first.query)}</h2>
+      <div class="gold"><strong>Gold answer:</strong> ${escapeHtml(first.gold_answer)}</div>
+      ${first.gold_source ? `<div class="gold-src"><strong>Gold source:</strong> ${escapeHtml(first.gold_source)}</div>` : ''}
+    </div>
+    <div class="cards">${group.rows.map(rowCard).join('')}</div>
+    <div class="nav bottom">
+      <button id="prevBtn2" ${current === 0 ? 'disabled' : ''}>← Previous</button>
+      <select id="jump">${groups.map((g, i) => `<option value="${i}" ${i === current ? 'selected' : ''}>Query ${escapeHtml(g.query_id)}</option>`).join('')}</select>
+      <button id="nextBtn2" ${current === groups.length - 1 ? 'disabled' : ''}>Next →</button>
+    </div>
+  `;
+  bind();
+}
+
+function rowCard(row) {
+  const isBaseline = row.condition === 'baseline';
+  return `
+    <section class="card ${escapeHtml(row.condition)}" data-row-id="${escapeHtml(row.row_id)}">
+      <div class="card-head">
+        <span class="badge ${escapeHtml(row.condition)}">${escapeHtml(CONDITION_LABELS[row.condition] || row.condition)}</span>
+        <span class="src">${escapeHtml(row.retrieved_sources || 'No retrieved sources')}</span>
+      </div>
+      <div class="answer">${escapeHtml(row.generated_answer)}</div>
+      <div class="scores">
+        ${selectField(row, 'correctness_0_2', 'Correctness', ['0', '1', '2'])}
+        ${selectField(row, 'relevance_0_2', 'Relevance', ['0', '1', '2'])}
+        ${isBaseline
+          ? '<div class="field"><label>Grounding</label><input value="N/A" disabled></div>'
+          : selectField(row, 'grounding_0_2', 'Grounding', ['0', '1', '2'])}
+        ${selectField(row, 'hallucination_0_1', 'Hallucination', ['0', '1'])}
+      </div>
+      <div class="field notes">
+        <label>Notes</label>
+        <textarea rows="2" data-field="notes">${escapeHtml(row.notes)}</textarea>
+      </div>
+    </section>
+  `;
+}
+
+function selectField(row, field, label, values) {
+  const currentValue = String(row[field] || '');
+  const options = ['<option value="">—</option>']
+    .concat(values.map(v => `<option value="${v}" ${currentValue === v ? 'selected' : ''}>${v}</option>`))
+    .join('');
+  return `<div class="field"><label>${label}</label><select data-field="${field}">${options}</select></div>`;
+}
+
+function bind() {
+  const prev = document.getElementById('prevBtn');
+  const next = document.getElementById('nextBtn');
+  const prev2 = document.getElementById('prevBtn2');
+  const next2 = document.getElementById('nextBtn2');
+  const jump = document.getElementById('jump');
+
+  if (prev) prev.onclick = () => { if (current > 0) { current--; render(); } };
+  if (next) next.onclick = () => { if (current < groups.length - 1) { current++; render(); } };
+  if (prev2) prev2.onclick = () => { if (current > 0) { current--; render(); } };
+  if (next2) next2.onclick = () => { if (current < groups.length - 1) { current++; render(); } };
+  if (jump) jump.onchange = () => { current = Number(jump.value); render(); };
+
+  document.querySelectorAll('.card').forEach(card => {
+    const rowId = card.dataset.rowId;
+    const row = data.find(r => String(r.row_id) === String(rowId));
+    if (!row) return;
+    card.querySelectorAll('[data-field]').forEach(el => {
+      const field = el.dataset.field;
+      if (el.tagName === 'SELECT') {
+        el.addEventListener('change', () => {
+          row[field] = el.value;
+          saveLocal();
+          updateProgress();
+        });
+      } else {
+        el.addEventListener('input', () => {
+          row[field] = el.value;
+          saveLocal();
+        });
+      }
+    });
+  });
+}
+
+function updateProgress() {
+  const el = document.querySelector('.progress');
+  if (el) el.innerHTML = progressText();
+}
+
+function saveLocal() {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(data));
+  } catch (err) {
+    // localStorage can be unavailable for local files in some browsers
+  }
+}
+
+function restoreLocal() {
+  try {
+    const raw = localStorage.getItem(storageKey);
+    if (!raw) return;
+    const saved = JSON.parse(raw);
+    const byId = new Map(saved.map(r => [String(r.row_id), r]));
+    for (const row of data) {
+      const s = byId.get(String(row.row_id));
+      if (!s) continue;
+      for (const f of EVAL_FIELDS) {
+        if (s[f] !== undefined) row[f] = s[f];
+      }
+    }
+  } catch (err) {
+    // ignore
+  }
+}
+
+function saveProgress() {
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+  downloadBlob(blob, 'labeling_progress.json');
+}
+
+function loadProgress(file) {
+  const reader = new FileReader();
+  reader.onload = e => {
+    try {
+      const saved = JSON.parse(e.target.result);
+      const byId = new Map(saved.map(r => [String(r.row_id), r]));
+      for (const row of data) {
+        const s = byId.get(String(row.row_id));
+        if (!s) continue;
+        for (const f of EVAL_FIELDS) {
+          if (s[f] !== undefined) row[f] = s[f];
+        }
+      }
+      saveLocal();
+      render();
+      setStatus('Progress loaded from ' + file.name + '.');
+    } catch (err) {
+      alert('Invalid progress file: ' + err.message);
+    }
+  };
+  reader.readAsText(file, 'UTF-8');
+}
+
+function clearProgress() {
+  if (!confirm('Clear all scores in this browser? Export first if you want to keep them.')) return;
+  try {
+    localStorage.removeItem(storageKey);
+  } catch (err) {
+    // ignore
+  }
+  for (const row of data) {
+    for (const f of EVAL_FIELDS) row[f] = '';
+  }
+  render();
+  setStatus('Cleared scores in this browser. Reload the CSV to start fresh.');
+}
+
+function csvEscape(value) {
+  const s = value === undefined || value === null ? '' : String(value);
+  return '"' + s.replace(/"/g, '""') + '"';
+}
+
+function exportCSV() {
+  if (!data.length) return;
+  const lines = [header.map(csvEscape).join(',')];
+  for (const row of data) {
+    lines.push(header.map(h => csvEscape(row[h])).join(','));
+  }
+  const csv = '\uFEFF' + lines.join('\r\n') + '\r\n';
+  const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+  downloadBlob(blob, 'labeling_sheet.csv');
+  setStatus(`Downloaded ${data.length} rows. Replace evaluation/labeling_sheet.csv with this file.`);
+}
+
+function downloadBlob(blob, filename) {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+}
+
+function escapeHtml(value) {
+  return String(value === undefined || value === null ? '' : value).replace(/[&<>"']/g, ch => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;'
+  }[ch]));
+}
+</script>
+</body>
+</html>

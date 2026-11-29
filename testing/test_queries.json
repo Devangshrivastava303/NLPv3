@@ -1,31 +1,352 @@
 [
-  {"id": 1, "query": "What documents are required for admission?", "category": "admissions", "answer_in_kb": true, "expected_doc": "admissions_faq.docx"},
-  {"id": 2, "query": "How can I apply for admission?", "category": "admissions", "answer_in_kb": true, "expected_doc": "admissions_faq.docx"},
-  {"id": 3, "query": "What is the eligibility requirement for undergraduate programmes?", "category": "admissions", "answer_in_kb": true, "expected_doc": "admissions_faq.docx"},
-  {"id": 4, "query": "Can international students apply for admission?", "category": "admissions", "answer_in_kb": true, "expected_doc": "admissions_faq.docx"},
-  {"id": 5, "query": "Whom should I contact for admission-related queries?", "category": "admissions", "answer_in_kb": true, "expected_doc": "contact_info.docx"},
-
-  {"id": 6, "query": "What types of fees may students need to pay?", "category": "fees", "answer_in_kb": true, "expected_doc": "fee_structure.docx"},
-  {"id": 7, "query": "Is the hostel fee included in the tuition fee?", "category": "fees", "answer_in_kb": true, "expected_doc": "fee_structure.docx"},
-  {"id": 8, "query": "Can fees be paid online?", "category": "fees", "answer_in_kb": true, "expected_doc": "fee_structure.docx"},
-  {"id": 9, "query": "Whom should I contact for fee-related issues?", "category": "fees", "answer_in_kb": true, "expected_doc": "contact_info.docx"},
-  {"id": 10, "query": "Can I pay my annual fee using cryptocurrency?", "category": "fees", "answer_in_kb": false, "expected_doc": null},
-
-  {"id": 11, "query": "When are semester examinations conducted?", "category": "examinations", "answer_in_kb": true, "expected_doc": "exam_schedule.docx"},
-  {"id": 12, "query": "What should I do if I miss an examination?", "category": "examinations", "answer_in_kb": true, "expected_doc": "exam_schedule.docx"},
-  {"id": 13, "query": "How can a student apply for a re-examination?", "category": "examinations", "answer_in_kb": true, "expected_doc": "exam_schedule.docx"},
-  {"id": 14, "query": "Where can I find the examination timetable?", "category": "examinations", "answer_in_kb": true, "expected_doc": "exam_schedule.docx"},
-  {"id": 15, "query": "What are the passing marks for the theory exam?", "category": "examinations", "answer_in_kb": false, "expected_doc": null},
-
-  {"id": 16, "query": "What are the library operating hours?", "category": "library", "answer_in_kb": true, "expected_doc": "library_info.docx"},
-  {"id": 17, "query": "How many books can a student borrow?", "category": "library", "answer_in_kb": true, "expected_doc": "library_info.docx"},
-  {"id": 18, "query": "What happens if a book is returned late?", "category": "library", "answer_in_kb": true, "expected_doc": "library_info.docx"},
-  {"id": 19, "query": "What should a student do if they lose their library card?", "category": "library", "answer_in_kb": true, "expected_doc": "library_info.docx"},
-  {"id": 20, "query": "How many e-books does the university digital library offer?", "category": "library", "answer_in_kb": false, "expected_doc": null},
-
-  {"id": 21, "query": "Who can apply for hostel accommodation?", "category": "hostel", "answer_in_kb": true, "expected_doc": "hostel_rules.docx"},
-  {"id": 22, "query": "What are the mess timings?", "category": "hostel", "answer_in_kb": true, "expected_doc": "hostel_rules.docx"},
-  {"id": 23, "query": "Are guests allowed to stay overnight?", "category": "hostel", "answer_in_kb": true, "expected_doc": "hostel_rules.docx"},
-  {"id": 24, "query": "What is the exact hostel fee for a non-AC room?", "category": "hostel", "answer_in_kb": false, "expected_doc": null},
-  {"id": 25, "query": "Does the hostel have a swimming pool?", "category": "hostel", "answer_in_kb": false, "expected_doc": null}
+  {
+    "id": 1,
+    "query": "What documents are required for admission?",
+    "category": "admissions",
+    "answer_in_kb": true,
+    "expected_doc": "admissions_faq.docx",
+    "gold_answer": "Students may be required to provide Class 10 and Class 12 marksheets/certificates, Transfer Certificate, Migration Certificate where applicable, identity proof, passport-size photographs, category certificate where applicable, and other documents specified by the university.",
+    "gold_source": "admissions_faq.docx#3",
+    "gold_evidence": "Students may be required to provide: Class 10 marksheet/certificate; Class 12 marksheet/certificate; Transfer Certificate; Migration Certificate, where applicable; Identity proof; Passport-size photographs; Category certificate, where applicable; and other documents specified by the university."
+  },
+  {
+    "id": 2,
+    "query": "How can I apply for admission?",
+    "category": "admissions",
+    "answer_in_kb": true,
+    "expected_doc": "admissions_faq.docx",
+    "gold_answer": "Students can apply through the university's official admission process by completing the application form, providing required academic details, uploading necessary documents, and following the admission office's instructions.",
+    "gold_source": "admissions_faq.docx#0",
+    "gold_evidence": "Students can apply for admission through the university's official admission process. Applicants should complete the application form, provide the required academic details, upload the necessary documents, and follow the instructions provided by the admission office."
+  },
+  {
+    "id": 3,
+    "query": "What is the eligibility requirement for undergraduate programmes?",
+    "category": "admissions",
+    "answer_in_kb": true,
+    "expected_doc": "admissions_faq.docx",
+    "gold_answer": "Eligibility depends on the programme; candidates must have successfully completed the required qualifying examination and satisfy the academic requirements specified for the selected programme.",
+    "gold_source": "admissions_faq.docx#1",
+    "gold_evidence": "Eligibility requirements depend on the programme. Generally, candidates must have successfully completed the required qualifying examination and satisfy the academic requirements specified for the selected programme."
+  },
+  {
+    "id": 4,
+    "query": "Can international students apply for admission?",
+    "category": "admissions",
+    "answer_in_kb": true,
+    "expected_doc": "admissions_faq.docx",
+    "gold_answer": "International admission requirements may differ from domestic admissions; international applicants should contact the university's admission/international office for applicable requirements and procedures.",
+    "gold_source": "admissions_faq.docx#7",
+    "gold_evidence": "International admission requirements may differ from domestic admissions. International applicants should contact the university's admission/international office for applicable requirements and procedures."
+  },
+  {
+    "id": 5,
+    "query": "Whom should I contact for admission-related queries?",
+    "category": "admissions",
+    "answer_in_kb": true,
+    "expected_doc": "contact_info.docx",
+    "gold_answer": "Contact the Admission Office for admission process, eligibility, application status, required documents, and programme information.",
+    "gold_source": "contact_info.docx#1",
+    "gold_evidence": "Department: Admission Office Contact for: Admission process; Eligibility; Application status; Required documents; Programme information."
+  },
+  {
+    "id": 6,
+    "query": "What types of fees may students need to pay?",
+    "category": "fees",
+    "answer_in_kb": true,
+    "expected_doc": "fee_structure.docx",
+    "gold_answer": "Depending on the programme and university rules, students may pay tuition fees, examination fees, registration fees, hostel fees, and other applicable charges.",
+    "gold_source": "fee_structure.docx#1",
+    "gold_evidence": "students may be required to pay tuition fees, examination fees, registration fees, hostel fees, and other applicable charges."
+  },
+  {
+    "id": 7,
+    "query": "Is the hostel fee included in the tuition fee?",
+    "category": "fees",
+    "answer_in_kb": true,
+    "expected_doc": "fee_structure.docx",
+    "gold_answer": "Hostel charges are generally treated separately from academic or tuition charges; students should check the applicable hostel fee notification.",
+    "gold_source": "fee_structure.docx#3",
+    "gold_evidence": "Hostel charges are generally treated separately from academic or tuition charges. Students should check the applicable hostel fee notification."
+  },
+  {
+    "id": 8,
+    "query": "Can fees be paid online?",
+    "category": "fees",
+    "answer_in_kb": true,
+    "expected_doc": "fee_structure.docx",
+    "gold_answer": "Where online payment facilities are provided, students can use the university's designated online payment system.",
+    "gold_source": "fee_structure.docx#4",
+    "gold_evidence": "Where online payment facilities are provided, students can use the university's designated online payment system."
+  },
+  {
+    "id": 9,
+    "query": "Whom should I contact for fee-related issues?",
+    "category": "fees",
+    "answer_in_kb": true,
+    "expected_doc": "contact_info.docx",
+    "gold_answer": "Contact the Accounts/Finance Office for tuition fee, fee payment, payment receipts, outstanding dues, refunds, and fee discrepancies.",
+    "gold_source": "contact_info.docx#2",
+    "gold_evidence": "Department: Accounts/Finance Office Contact for: Tuition fee; Fee payment; Payment receipt; Outstanding dues; Refund-related queries; Fee discrepancies."
+  },
+  {
+    "id": 10,
+    "query": "Can I pay my annual fee using cryptocurrency?",
+    "category": "fees",
+    "answer_in_kb": false,
+    "expected_doc": null,
+    "gold_answer": "Information not available in the knowledge base.",
+    "gold_source": null,
+    "gold_evidence": null
+  },
+  {
+    "id": 11,
+    "query": "When are semester examinations conducted?",
+    "category": "examinations",
+    "answer_in_kb": true,
+    "expected_doc": "exam_schedule.docx",
+    "gold_answer": "Semester examinations are conducted according to the examination schedule released by the university; the schedule may differ between programmes and semesters.",
+    "gold_source": "exam_schedule.docx#0",
+    "gold_evidence": "Semester examinations are conducted according to the examination schedule released by the university. The schedule may differ between programmes and semesters."
+  },
+  {
+    "id": 12,
+    "query": "What should I do if I miss an examination?",
+    "category": "examinations",
+    "answer_in_kb": true,
+    "expected_doc": "exam_schedule.docx",
+    "gold_answer": "Contact the concerned department or examination office immediately; the action taken depends on the reason and applicable examination rules.",
+    "gold_source": "exam_schedule.docx#3",
+    "gold_evidence": "A student who misses an examination should contact the concerned department or examination office immediately. The action taken depends on the reason and applicable examination rules."
+  },
+  {
+    "id": 13,
+    "query": "How can a student apply for a re-examination?",
+    "category": "examinations",
+    "answer_in_kb": true,
+    "expected_doc": "exam_schedule.docx",
+    "gold_answer": "Eligible students must complete the examination application process within the announced deadline and pay any applicable examination fee.",
+    "gold_source": "exam_schedule.docx#4",
+    "gold_evidence": "Eligible students must complete the examination application process within the announced deadline and pay any applicable examination fee."
+  },
+  {
+    "id": 14,
+    "query": "Where can I find the examination timetable?",
+    "category": "examinations",
+    "answer_in_kb": true,
+    "expected_doc": "exam_schedule.docx",
+    "gold_answer": "Refer to the latest examination notification or timetable issued through the university's official communication channels.",
+    "gold_source": "exam_schedule.docx#1",
+    "gold_evidence": "Students should refer to the latest examination notification or timetable issued through the university's official communication channels."
+  },
+  {
+    "id": 15,
+    "query": "What are the passing marks for the theory exam?",
+    "category": "examinations",
+    "answer_in_kb": false,
+    "expected_doc": null,
+    "gold_answer": "Information not available in the knowledge base.",
+    "gold_source": null,
+    "gold_evidence": null
+  },
+  {
+    "id": 16,
+    "query": "What are the library operating hours?",
+    "category": "library",
+    "answer_in_kb": true,
+    "expected_doc": "library_info.docx",
+    "gold_answer": "Library operating hours are determined by the university/library administration and may change during examinations, holidays, or special circumstances; students should check the latest library notice.",
+    "gold_source": "library_info.docx#1",
+    "gold_evidence": "Library operating hours are determined by the university/library administration and may change during examinations, holidays, or special circumstances. Students should check the latest library notice for current timings."
+  },
+  {
+    "id": 17,
+    "query": "How many books can a student borrow?",
+    "category": "library",
+    "answer_in_kb": true,
+    "expected_doc": "library_info.docx",
+    "gold_answer": "The borrowing limit depends on the student's category and current library regulations; students should check their applicable borrowing limit with the library.",
+    "gold_source": "library_info.docx#2",
+    "gold_evidence": "The borrowing limit depends on the student's category and the current library regulations. Students should check their applicable borrowing limit with the library."
+  },
+  {
+    "id": 18,
+    "query": "What happens if a book is returned late?",
+    "category": "library",
+    "answer_in_kb": true,
+    "expected_doc": "library_info.docx",
+    "gold_answer": "Late returns may attract a fine or other action according to the library's current rules.",
+    "gold_source": "library_info.docx#4",
+    "gold_evidence": "Late returns may attract a fine or other action according to the library's current rules."
+  },
+  {
+    "id": 19,
+    "query": "What should a student do if they lose their library card?",
+    "category": "library",
+    "answer_in_kb": true,
+    "expected_doc": "library_info.docx",
+    "gold_answer": "Report the lost library card to the library immediately and follow the procedure for obtaining a replacement.",
+    "gold_source": "library_info.docx#6",
+    "gold_evidence": "Students should report a lost library card to the library immediately and follow the procedure for obtaining a replacement."
+  },
+  {
+    "id": 20,
+    "query": "How many e-books does the university digital library offer?",
+    "category": "library",
+    "answer_in_kb": false,
+    "expected_doc": null,
+    "gold_answer": "Information not available in the knowledge base.",
+    "gold_source": null,
+    "gold_evidence": null
+  },
+  {
+    "id": 21,
+    "query": "Who can apply for hostel accommodation?",
+    "category": "hostel",
+    "answer_in_kb": true,
+    "expected_doc": "hostel_rules.docx",
+    "gold_answer": "Eligible students may apply for hostel accommodation according to room availability and university hostel admission rules.",
+    "gold_source": "hostel_rules.docx#1",
+    "gold_evidence": "Eligible students may apply for hostel accommodation according to the availability of rooms and university hostel admission rules."
+  },
+  {
+    "id": 22,
+    "query": "What are the mess timings?",
+    "category": "hostel",
+    "answer_in_kb": true,
+    "expected_doc": "hostel_rules.docx",
+    "gold_answer": "Mess timings are determined by the hostel administration and may vary for breakfast, lunch, evening refreshments, and dinner; students should follow the current hostel notice.",
+    "gold_source": "hostel_rules.docx#3",
+    "gold_evidence": "Mess timings are determined by the hostel administration and may vary for breakfast, lunch, evening refreshments, and dinner. Students should follow the current hostel notice."
+  },
+  {
+    "id": 23,
+    "query": "Are guests allowed to stay overnight?",
+    "category": "hostel",
+    "answer_in_kb": true,
+    "expected_doc": "hostel_rules.docx",
+    "gold_answer": "Overnight stays by guests are subject to hostel regulations and permission from the authorized hostel administration.",
+    "gold_source": "hostel_rules.docx#6",
+    "gold_evidence": "Overnight stays by guests are subject to hostel regulations and permission from the authorized hostel administration."
+  },
+  {
+    "id": 24,
+    "query": "What is the exact hostel fee for a non-AC room?",
+    "category": "hostel",
+    "answer_in_kb": false,
+    "expected_doc": null,
+    "gold_answer": "Information not available in the knowledge base.",
+    "gold_source": null,
+    "gold_evidence": null
+  },
+  {
+    "id": 25,
+    "query": "Does the hostel have a swimming pool?",
+    "category": "hostel",
+    "answer_in_kb": false,
+    "expected_doc": null,
+    "gold_answer": "Information not available in the knowledge base.",
+    "gold_source": null,
+    "gold_evidence": null
+  },
+  {
+    "id": 26,
+    "query": "Is there a canteen on campus?",
+    "category": "general",
+    "answer_in_kb": true,
+    "expected_doc": "campus_facilities.docx",
+    "gold_answer": "Campus food and refreshment facilities may be available for students and staff; students should follow the operating hours and rules displayed by the facility.",
+    "gold_source": "campus_facilities.docx#0",
+    "gold_evidence": "Campus food and refreshment facilities may be available for students and staff. Students should follow the operating hours and rules displayed by the facility."
+  },
+  {
+    "id": 27,
+    "query": "Is Wi-Fi available on campus?",
+    "category": "general",
+    "answer_in_kb": true,
+    "expected_doc": "campus_facilities.docx",
+    "gold_answer": "Campus internet or Wi-Fi facilities may be provided to authorized students and staff; access requirements and usage rules are determined by the university's IT administration.",
+    "gold_source": "campus_facilities.docx#1",
+    "gold_evidence": "Campus internet or Wi-Fi facilities may be provided to authorized students and staff. Access requirements and usage rules are determined by the university's IT administration."
+  },
+  {
+    "id": 28,
+    "query": "Are computer labs available?",
+    "category": "general",
+    "answer_in_kb": true,
+    "expected_doc": "campus_facilities.docx",
+    "gold_answer": "Computer laboratories are available for academic and practical learning activities; students must follow laboratory usage and security rules.",
+    "gold_source": "campus_facilities.docx#2",
+    "gold_evidence": "Computer laboratories are available for academic and practical learning activities. Students must follow laboratory usage and security rules."
+  },
+  {
+    "id": 29,
+    "query": "Whom should I contact for IT or Wi-Fi problems?",
+    "category": "general",
+    "answer_in_kb": true,
+    "expected_doc": "contact_info.docx",
+    "gold_answer": "Contact IT/Technical Support for campus Wi-Fi, student portal, login problems, technical issues, and network-related problems.",
+    "gold_source": "contact_info.docx#5",
+    "gold_evidence": "Department: IT/Technical Support Contact for: Campus Wi-Fi; Student portal; Login problems; Technical issues; Network-related problems."
+  },
+  {
+    "id": 30,
+    "query": "How can students report a campus facility problem?",
+    "category": "general",
+    "answer_in_kb": true,
+    "expected_doc": "campus_facilities.docx",
+    "gold_answer": "Students should report maintenance, internet, classroom, laboratory, or other facility issues to the relevant campus administration or support department.",
+    "gold_source": "campus_facilities.docx#7",
+    "gold_evidence": "Students should report maintenance, internet, classroom, laboratory, or other facility issues to the relevant campus administration or support department."
+  },
+  {
+    "id": 31,
+    "query": "What is the exact scholarship application deadline?",
+    "category": "admissions",
+    "answer_in_kb": false,
+    "expected_doc": null,
+    "gold_answer": "Information not available in the knowledge base.",
+    "gold_source": null,
+    "gold_evidence": null
+  },
+  {
+    "id": 32,
+    "query": "What is the exact late payment fee for tuition?",
+    "category": "fees",
+    "answer_in_kb": false,
+    "expected_doc": null,
+    "gold_answer": "Information not available in the knowledge base.",
+    "gold_source": null,
+    "gold_evidence": null
+  },
+  {
+    "id": 33,
+    "query": "What is the exact date of the next internal examination?",
+    "category": "examinations",
+    "answer_in_kb": false,
+    "expected_doc": null,
+    "gold_answer": "Information not available in the knowledge base.",
+    "gold_source": null,
+    "gold_evidence": null
+  },
+  {
+    "id": 34,
+    "query": "What is the exact fine amount for a late library return?",
+    "category": "library",
+    "answer_in_kb": false,
+    "expected_doc": null,
+    "gold_answer": "Information not available in the knowledge base.",
+    "gold_source": null,
+    "gold_evidence": null
+  },
+  {
+    "id": 35,
+    "query": "What is the exact monthly mess fee?",
+    "category": "hostel",
+    "answer_in_kb": false,
+    "expected_doc": null,
+    "gold_answer": "Information not available in the knowledge base.",
+    "gold_source": null,
+    "gold_evidence": null
+  }
 ]

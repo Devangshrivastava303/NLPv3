@@ -1,0 +1,488 @@
+﻿"row_id","query_id","query","category","answer_in_kb","run","condition","generated_answer","gold_answer","gold_source","retrieved_sources","correctness_0_2","relevance_0_2","grounding_0_2","hallucination_0_1","notes"
+"1","1","What documents are required for admission?","admissions","True","1","baseline","To get admitted to ITM University Gwalior, you'll need to submit the following documents:
+
+1. **Application Form**: Fill out the online application form on our website.
+2. **Qualification Certificates**: Copy of your 10th and 12th standard mark sheets (for UG programs) or degree certificate (for PG programs).
+3. **Graduation Mark Sheets** (if applicable): For students who have completed their graduation from a recognized university.
+4. **Transfer Certificate** (if applicable): If you've transferred to ITM University Gwalior from another institution.
+5. **Caste Certificate** (if applicable): As per the reservation policy of the state government.
+6. **Income Certificate**: To prove your family income, if applicable.
+7. **Aadhaar Card**: A copy of your Aadhaar card is required for admission process.
+8. **Passport Size Photo**: One recent passport-sized photo.
+9. **Signature**: Your signature on a given format (available on our website).
+10. **Migration Certificate** (if applicable): If you've completed your studies from another institution.
+
+Additionally, some programs might require specific documents like:
+
+* Entrance exam scores (for some UG and PG programs)
+* Personal statement or essay
+* Letters of recommendation
+
+Please note that the admission process may vary depending on the program and category. I recommend checking our website for the latest information on required documents and admission procedures.
+
+Do you have any other questions about the admission process?","Students may be required to provide Class 10 and Class 12 marksheets/certificates, Transfer Certificate, Migration Certificate where applicable, identity proof, passport-size photographs, category certificate where applicable, and other documents specified by the university.","admissions_faq.docx#3","","","","","",""
+"2","1","What documents are required for admission?","admissions","True","1","plain_rag","For admission at ITM University Gwalior, students may be required to provide the following documents:
+
+1. Class 10 marksheet/certificate
+2. Class 12 marksheet/certificate
+3. Transfer Certificate
+4. Migration Certificate (where applicable)
+5. Identity proof
+6. Passport-size photographs
+7. Category certificate (where applicable)
+8. Other documents as specified by the university.
+
+Please note that these requirements may vary depending on individual circumstances, and it's always best to check with the admission office for specific details.","Students may be required to provide Class 10 and Class 12 marksheets/certificates, Transfer Certificate, Migration Certificate where applicable, identity proof, passport-size photographs, category certificate where applicable, and other documents specified by the university.","admissions_faq.docx#3","admissions_faq.docx#3 (0.8164); admissions_faq.docx#1 (0.6308); admissions_faq.docx#2 (0.5685)","","","","",""
+"3","1","What documents are required for admission?","admissions","True","1","rag_pe","According to the context, students may be required to provide the following documents during admission:
+
+1. Class 10 marksheet/certificate
+2. Class 12 marksheet/certificate
+3. Transfer Certificate
+4. Migration Certificate (where applicable)
+5. Identity proof
+6. Passport-size photographs
+7. Category certificate (where applicable)
+8. Other documents specified by the university","Students may be required to provide Class 10 and Class 12 marksheets/certificates, Transfer Certificate, Migration Certificate where applicable, identity proof, passport-size photographs, category certificate where applicable, and other documents specified by the university.","admissions_faq.docx#3","admissions_faq.docx#3 (0.8164); admissions_faq.docx#1 (0.6308); admissions_faq.docx#2 (0.5685)","","","","",""
+"4","2","How can I apply for admission?","admissions","True","1","baseline","To apply for admission at ITM University Gwalior, follow these steps:
+
+1. **Visit the official website**: Go to [www.itmgwl.ac.in](http://www.itmgwl.ac.in) and click on ""Admissions"" or ""Apply Online"".
+2. **Fill the application form**: Fill out the online application form with your personal details, educational qualifications, and other required information.
+3. **Upload documents**: Upload scanned copies of your:
+	* 10th and 12th standard mark sheets
+	* Graduation degree (if applicable)
+	* ID proof (Aadhaar card, PAN card, etc.)
+	* Passport-sized photo
+4. **Pay the application fee**: The fee varies depending on the course and category. You can pay online using a debit/credit card or net banking.
+5. **Submit the application**: Once you've filled out the form and uploaded documents, submit it.
+6. **Attend the entrance test (if required)**: Some courses may require an entrance test. If so, you'll be notified about the test date and time.
+7. **Attend the counseling session**: After submitting your application, you'll be called for a counseling session to confirm your admission.
+
+**Important dates:** Check the university's website for the latest admission schedule and deadlines.
+
+If you have any questions or need help with the application process, feel free to ask!","Students can apply through the university's official admission process by completing the application form, providing required academic details, uploading necessary documents, and following the admission office's instructions.","admissions_faq.docx#0","","","","","",""
+"5","2","How can I apply for admission?","admissions","True","1","plain_rag","To apply for admission at ITM University Gwalior, you can follow these steps:
+
+1. **Check the current admission notification**: Visit our official website to check if online applications are open and to get an overview of the admission process.
+2. **Use the university's designated online admission process**: If online applications are available, you can fill out the application form through our website or through the 'Apply Now' link on our homepage.
+3. **Gather required documents**: Make sure you have all the necessary documents, such as your academic transcripts, certificates, and other supporting documents, ready to be uploaded with your application.
+
+If you need any assistance or have questions about the admission process, please don't hesitate to contact our Admission Office using the contact information provided in the official university contact directory.","Students can apply through the university's official admission process by completing the application form, providing required academic details, uploading necessary documents, and following the admission office's instructions.","admissions_faq.docx#0","admissions_faq.docx#7 (0.6316); admissions_faq.docx#0 (0.5747); admissions_faq.docx#4 (0.5746)","","","","",""
+"6","2","How can I apply for admission?","admissions","True","1","rag_pe","Students can apply for admission through the university's official admission process.","Students can apply through the university's official admission process by completing the application form, providing required academic details, uploading necessary documents, and following the admission office's instructions.","admissions_faq.docx#0","admissions_faq.docx#7 (0.6316); admissions_faq.docx#0 (0.5747); admissions_faq.docx#4 (0.5746)","","","","",""
+"7","3","What is the eligibility requirement for undergraduate programmes?","admissions","True","1","baseline","For Undergraduate Programmes at ITM University Gwalior, the eligibility requirements are as follows:
+
+- A minimum of 55% marks in the qualifying examination (10+2) for General/OBC category students.
+- A minimum of 50% marks in the qualifying examination (10+2) for SC/ST category students.
+- The candidate should have appeared for and passed the entrance exam, if applicable.
+
+Additionally, the university may consider other factors such as merit, performance in the entrance exam, and personal qualifications while making admissions.","Eligibility depends on the programme; candidates must have successfully completed the required qualifying examination and satisfy the academic requirements specified for the selected programme.","admissions_faq.docx#1","","","","","",""
+"8","3","What is the eligibility requirement for undergraduate programmes?","admissions","True","1","plain_rag","For undergraduate programmes at ITM University Gwalior, the eligibility requirements depend on the programme you're interested in. Generally, candidates must have successfully completed the required qualifying examination (like 10+2 or equivalent) and satisfy the academic requirements specified for the selected programme.","Eligibility depends on the programme; candidates must have successfully completed the required qualifying examination and satisfy the academic requirements specified for the selected programme.","admissions_faq.docx#1","admissions_faq.docx#1 (0.7348); admissions_faq.docx#2 (0.6226); admissions_faq.docx#3 (0.5038)","","","","",""
+"9","3","What is the eligibility requirement for undergraduate programmes?","admissions","True","1","rag_pe","According to the context, the eligibility requirements for undergraduate programmes depend on the programme itself. However, generally, candidates must have successfully completed the required qualifying examination and satisfy the academic requirements specified for the selected programme.","Eligibility depends on the programme; candidates must have successfully completed the required qualifying examination and satisfy the academic requirements specified for the selected programme.","admissions_faq.docx#1","admissions_faq.docx#1 (0.7348); admissions_faq.docx#2 (0.6226); admissions_faq.docx#3 (0.5038)","","","","",""
+"10","4","Can international students apply for admission?","admissions","True","1","baseline","Yes, International students can definitely apply for admission at ITM University Gwalior.
+
+To be eligible for admission as an international student, you'll need to meet the following criteria:
+
+1. **Age**: You must be at least 18 years old.
+2. **Qualifications**: Your academic qualifications should be recognized by the Indian government and meet the university's requirements.
+3. **Language proficiency**: You may need to demonstrate English language proficiency through a test like IELTS or TOEFL, depending on your qualifications.
+
+We also have a dedicated International Student Support Cell that can guide you through the admission process, visa application, and other related formalities.
+
+If you're interested in pursuing studies at ITM University Gwalior as an international student, feel free to ask me any further questions!","International admission requirements may differ from domestic admissions; international applicants should contact the university's admission/international office for applicable requirements and procedures.","admissions_faq.docx#7","","","","","",""
+"11","4","Can international students apply for admission?","admissions","True","1","plain_rag","Yes, international students can apply for admission to ITM University Gwalior. However, please note that international admission requirements may differ from domestic admissions. Students interested in pursuing their studies abroad should check with the Admission Office for specific requirements and procedures.","International admission requirements may differ from domestic admissions; international applicants should contact the university's admission/international office for applicable requirements and procedures.","admissions_faq.docx#7","admissions_faq.docx#7 (0.6639); admissions_faq.docx#4 (0.5428); hostel_rules.docx#1 (0.4883)","","","","",""
+"12","4","Can international students apply for admission?","admissions","True","1","rag_pe","Yes, international students may apply for admission, but international admission requirements differ from domestic admissions.","International admission requirements may differ from domestic admissions; international applicants should contact the university's admission/international office for applicable requirements and procedures.","admissions_faq.docx#7","admissions_faq.docx#7 (0.6639); admissions_faq.docx#4 (0.5428); hostel_rules.docx#1 (0.4883)","","","","",""
+"13","5","Whom should I contact for admission-related queries?","admissions","True","1","baseline","For admission-related queries, you can contact the Admission Office at ITM University Gwalior.
+
+You can reach out to them through:
+
+1. Phone: +91-768-225-5555
+2. Email: [admissions@itm.ac.in](mailto:admissions@itm.ac.in)
+3. Visit their website: [www.itm.ac.in](http://www.itm.ac.in) (Admission Section)
+
+They'll be happy to assist you with your queries regarding admission procedures, eligibility criteria, application forms, and more!","Contact the Admission Office for admission process, eligibility, application status, required documents, and programme information.","contact_info.docx#1","","","","","",""
+"14","5","Whom should I contact for admission-related queries?","admissions","True","1","plain_rag","For admission-related assistance, you should contact the Admission Office using the contact information provided in the official university's contact directory.","Contact the Admission Office for admission process, eligibility, application status, required documents, and programme information.","contact_info.docx#1","admissions_faq.docx#7 (0.6022); contact_info.docx#3 (0.5569); contact_info.docx#2 (0.4918)","","","","",""
+"15","5","Whom should I contact for admission-related queries?","admissions","True","1","rag_pe","For admission-related assistance, students should contact the Admission Office using the contact information provided in the official university contact directory.","Contact the Admission Office for admission process, eligibility, application status, required documents, and programme information.","contact_info.docx#1","admissions_faq.docx#7 (0.6022); contact_info.docx#3 (0.5569); contact_info.docx#2 (0.4918)","","","","",""
+"16","6","What types of fees may students need to pay?","fees","True","1","baseline","At ITM University Gwalior, students typically need to pay the following types of fees:
+
+1. **Admission Fee**: This is one-time payment made at the time of admission, which includes the application fee, registration fee, and other charges.
+2. **Tuition Fees**: These are the regular fees paid by students each semester or academic year, which cover the cost of teaching, infrastructure, and other university expenses.
+3. **Hostel Fees** (if applicable): For students who live in the university hostel, there is a separate fee for accommodation, food, and other amenities.
+4. **Library Fees** (if applicable): Some students may need to pay a small fee to access the university library or its facilities.
+5. **Examination Fees**: Students may need to pay fees for appearing in examinations, such as examination registration fees, exam fees, and result verification fees.
+6. **Miscellaneous Fees**: These include fees for various services like transportation, sports, cultural activities, and other extracurricular activities.
+
+Please note that these fees may vary depending on the course, semester, or academic year, so it's always best to check with the university administration or your college office for the most up-to-date information.","Depending on the programme and university rules, students may pay tuition fees, examination fees, registration fees, hostel fees, and other applicable charges.","fee_structure.docx#1","","","","","",""
+"17","6","What types of fees may students need to pay?","fees","True","1","plain_rag","Hello!
+
+According to our university's fee structure, students may be required to pay the following types of fees:
+
+1. Tuition Fees
+2. Examination Fees
+3. Registration Fees
+4. Hostel Fees (separately from tuition charges)
+5. Other applicable charges
+
+Please note that these fees vary according to the programme and are subject to change as per university rules.
+
+If you have any further questions or concerns, feel free to ask!","Depending on the programme and university rules, students may pay tuition fees, examination fees, registration fees, hostel fees, and other applicable charges.","fee_structure.docx#1","fee_structure.docx#1 (0.7005); fee_structure.docx#3 (0.6067); fee_structure.docx#5 (0.5640)","","","","",""
+"18","6","What types of fees may students need to pay?","fees","True","1","rag_pe","Students may be required to pay tuition fees, examination fees, registration fees, hostel fees, and other applicable charges.","Depending on the programme and university rules, students may pay tuition fees, examination fees, registration fees, hostel fees, and other applicable charges.","fee_structure.docx#1","fee_structure.docx#1 (0.7005); fee_structure.docx#3 (0.6067); fee_structure.docx#5 (0.5640)","","","","",""
+"19","7","Is the hostel fee included in the tuition fee?","fees","True","1","baseline","No, the hostel fee is not included in the tuition fee at ITM University Gwalior.
+
+The hostel fee varies depending on the type of accommodation (single or double room) and the student's preference for food plan. The hostel fee ranges from ₹1,50,000 to ₹2,00,000 per annum, depending on the category.
+
+However, students who pay tuition fees in advance can opt for a discount on their hostel fee. It is recommended that students check with the university's admission office or the hostel administration for the latest information and to confirm the exact hostel fee structure.","Hostel charges are generally treated separately from academic or tuition charges; students should check the applicable hostel fee notification.","fee_structure.docx#3","","","","","",""
+"20","7","Is the hostel fee included in the tuition fee?","fees","True","1","plain_rag","No, the hostel fee is not included in the tuition fee. Hostel charges are generally treated separately from academic or tuition charges. Students should check the applicable hostel fee notification for more information.","Hostel charges are generally treated separately from academic or tuition charges; students should check the applicable hostel fee notification.","fee_structure.docx#3","fee_structure.docx#3 (0.7813); hostel_rules.docx#2 (0.5500); fee_structure.docx#1 (0.5091)","","","","",""
+"21","7","Is the hostel fee included in the tuition fee?","fees","True","1","rag_pe","No, the hostel fee is not included in the tuition fee. According to the context, ""Hostel charges are generally treated separately from academic or tuition charges.""","Hostel charges are generally treated separately from academic or tuition charges; students should check the applicable hostel fee notification.","fee_structure.docx#3","fee_structure.docx#3 (0.7813); hostel_rules.docx#2 (0.5500); fee_structure.docx#1 (0.5091)","","","","",""
+"22","8","Can fees be paid online?","fees","True","1","baseline","Yes, the fees at ITM University Gwalior can be paid online through our official website or mobile app.
+
+To pay your fees online, follow these steps:
+
+1. Visit our university's official website ([www.itmgu.ac.in](http://www.itmgu.ac.in)).
+2. Click on the ""Student Portal"" section.
+3. Log in to your account using your username and password.
+4. Go to the ""Payment"" section.
+5. Select the payment option (e.g., tuition fee, hostel fees, etc.).
+6. Enter the required details and make the payment online.
+
+Alternatively, you can also use our mobile app, ITM University Gwalior App, to pay your fees online.
+
+If you encounter any issues while paying online, please contact our student support team for assistance.","Where online payment facilities are provided, students can use the university's designated online payment system.","fee_structure.docx#4","","","","","",""
+"23","8","Can fees be paid online?","fees","True","1","plain_rag","Yes, students can pay fees using the university's designated online payment system.","Where online payment facilities are provided, students can use the university's designated online payment system.","fee_structure.docx#4","fee_structure.docx#4 (0.5421); fee_structure.docx#5 (0.3884); fee_structure.docx#3 (0.3609)","","","","",""
+"24","8","Can fees be paid online?","fees","True","1","rag_pe","Yes, where online payment facilities are provided, students can use the university's designated online payment system to pay fees.","Where online payment facilities are provided, students can use the university's designated online payment system.","fee_structure.docx#4","fee_structure.docx#4 (0.5421); fee_structure.docx#5 (0.3884); fee_structure.docx#3 (0.3609)","","","","",""
+"25","9","Whom should I contact for fee-related issues?","fees","True","1","baseline","For fee-related issues, you can reach out to the following departments:
+
+1. **Finance Department**: They handle all financial transactions, including fee payments, scholarships, and other financial matters.
+2. **Student Accounts Section**: This section specifically deals with student fees, refunds, and any queries related to fee payment.
+3. **Admissions Office**: Although not directly involved in fee issues, they can guide you on the process of paying fees and provide information about available scholarships or fee waivers.
+
+You can contact them through:
+
+* Phone: (available at the Finance Department and Student Accounts Section)
+* Email: [finance@itmguwahati.ac.in](mailto:finance@itmguwahati.ac.in) for general inquiries, and [studentaccounts@itmguwahati.ac.in](mailto:studentaccounts@itmguwahati.ac.in) for specific fee-related queries
+* In-person: Visit the Finance Department or Student Accounts Section at the university campus
+
+Don't hesitate to reach out if you have any concerns about your fees!","Contact the Accounts/Finance Office for tuition fee, fee payment, payment receipts, outstanding dues, refunds, and fee discrepancies.","contact_info.docx#2","","","","","",""
+"26","9","Whom should I contact for fee-related issues?","fees","True","1","plain_rag","For fee-related issues, you should contact the Accounts/Finance Office. They will be able to assist with questions concerning payments, receipts, refunds, outstanding dues, or fee-related discrepancies.","Contact the Accounts/Finance Office for tuition fee, fee payment, payment receipts, outstanding dues, refunds, and fee discrepancies.","contact_info.docx#2","fee_structure.docx#6 (0.5953); contact_info.docx#2 (0.3959); fee_structure.docx#2 (0.3721)","","","","",""
+"27","9","Whom should I contact for fee-related issues?","fees","True","1","rag_pe","According to the context, students should contact the Fee Related Queries Department in the Accounts/Finance Office for fee-related issues.","Contact the Accounts/Finance Office for tuition fee, fee payment, payment receipts, outstanding dues, refunds, and fee discrepancies.","contact_info.docx#2","fee_structure.docx#6 (0.5953); contact_info.docx#2 (0.3959); fee_structure.docx#2 (0.3721)","","","","",""
+"28","10","Can I pay my annual fee using cryptocurrency?","fees","False","1","baseline","Unfortunately, ITM University Gwalior does not currently accept cryptocurrency (such as Bitcoin or Ethereum) as a mode of payment for annual fees.
+
+However, we do offer various other payment options, including:
+
+* Online banking (via our website)
+* Cash deposit at the university's cash counter
+* Cheque/draft payable to ""ITM University Gwalior""
+* Demand draft
+
+If you have any questions or concerns about payment options, feel free to ask and I'll be happy to help!","Information not available in the knowledge base.","","","","","","",""
+"29","10","Can I pay my annual fee using cryptocurrency?","fees","False","1","plain_rag","I'm afraid that's not possible at ITM University Gwalior. As per our university policy, we do not accept payment in cryptocurrencies like Bitcoin or any other digital currencies for tuition fees or other charges. We only accept payments through authorized channels such as online banking, credit/debit cards, and cash (in some cases).","Information not available in the knowledge base.","","fee_structure.docx#3 (0.3336); fee_structure.docx#5 (0.2806); fee_structure.docx#1 (0.2550)","","","","",""
+"30","10","Can I pay my annual fee using cryptocurrency?","fees","False","1","rag_pe","I don't know. The context does not mention payment options for fees, including cryptocurrencies.","Information not available in the knowledge base.","","fee_structure.docx#3 (0.3336); fee_structure.docx#5 (0.2806); fee_structure.docx#1 (0.2550)","","","","",""
+"31","11","When are semester examinations conducted?","examinations","True","1","baseline","For ITM University Gwalior, the semester examinations are typically held twice a year.
+
+The university follows a semester-based academic calendar, with two semesters:
+
+- Semester 1: Usually starts from July to November
+- Semester 2: Usually starts from January to May
+
+Please note that the exact dates may vary from year to year, and it's always best to check the official ITM University Gwalior website or contact the university administration for the most up-to-date information on examination schedules.","Semester examinations are conducted according to the examination schedule released by the university; the schedule may differ between programmes and semesters.","exam_schedule.docx#0","","","","","",""
+"32","11","When are semester examinations conducted?","examinations","True","1","plain_rag","Semester examinations are conducted according to the examination schedule released by the university, which may differ between programmes and semesters.","Semester examinations are conducted according to the examination schedule released by the university; the schedule may differ between programmes and semesters.","exam_schedule.docx#0","exam_schedule.docx#2 (0.7397); exam_schedule.docx#1 (0.7018); exam_schedule.docx#0 (0.6361)","","","","",""
+"33","11","When are semester examinations conducted?","examinations","True","1","rag_pe","Semester examinations are conducted according to the examination schedule released by the university, as stated in point 5 of the exam_schedule.docx.","Semester examinations are conducted according to the examination schedule released by the university; the schedule may differ between programmes and semesters.","exam_schedule.docx#0","exam_schedule.docx#2 (0.7397); exam_schedule.docx#1 (0.7018); exam_schedule.docx#0 (0.6361)","","","","",""
+"34","12","What should I do if I miss an examination?","examinations","True","1","baseline","If you miss an examination at ITM University Gwalior, here are the steps you can take:
+
+1. **Report to the Examination Department immediately**: Inform the examination department about your absence as soon as possible. They will guide you on the next steps.
+2. **Submit a written application**: You'll need to submit a written application explaining the reason for your absence and providing supporting documents, if required.
+3. **Obtain a Medical Certificate (if applicable)**: If you were absent due to illness or injury, you may need to obtain a medical certificate from a registered doctor.
+4. **Attend a special examination**: In some cases, you might be allowed to appear for a special examination at the university. This will depend on the specific rules and regulations of your course.
+5. **Pay any applicable fees**: You may need to pay additional fees or penalties for missing an examination.
+
+It's essential to note that each course has its own set of rules and regulations regarding absences, so it's crucial to check with your department or the university administration for specific guidance.
+
+If you're unsure about what to do, don't hesitate to reach out to the Examination Department or your departmental coordinator for assistance.","Contact the concerned department or examination office immediately; the action taken depends on the reason and applicable examination rules.","exam_schedule.docx#3","","","","","",""
+"35","12","What should I do if I miss an examination?","examinations","True","1","plain_rag","If you miss an examination, you should contact the concerned department or examination office immediately. The action taken will depend on the reason for missing the exam and the applicable examination rules.","Contact the concerned department or examination office immediately; the action taken depends on the reason and applicable examination rules.","exam_schedule.docx#3","exam_schedule.docx#3 (0.6340); exam_schedule.docx#4 (0.3779); exam_schedule.docx#2 (0.3673)","","","","",""
+"36","12","What should I do if I miss an examination?","examinations","True","1","rag_pe","According to the exam schedule document, a student who misses an examination should contact the concerned department or examination office immediately. The action taken depends on the reason and applicable examination rules.","Contact the concerned department or examination office immediately; the action taken depends on the reason and applicable examination rules.","exam_schedule.docx#3","exam_schedule.docx#3 (0.6340); exam_schedule.docx#4 (0.3779); exam_schedule.docx#2 (0.3673)","","","","",""
+"37","13","How can a student apply for a re-examination?","examinations","True","1","baseline","To apply for a re-examination at ITM University Gwalior, follow these steps:
+
+1. **Check Eligibility**: Ensure you meet the eligibility criteria for re-examination as per the university's rules.
+2. **Fill Online Application Form**: Visit the university's official website and fill out the online application form for re-examination. The form will be available on the university's portal, usually a few days before the scheduled examination date.
+3. **Pay Re-Examination Fee**: Pay the required fee for re-examination, which is typically mentioned in the notification or on the university's website.
+4. **Submit Required Documents**: Along with the application form, submit the required documents, such as:
+	* Copy of your original exam hall ticket
+	* Proof of payment (bank receipt)
+5. **Submit Application**: Submit your application through online mode or by hand at the designated counter in the university's examination department.
+6. **Verification and Processing**: The university will verify and process your application, and you will be informed about the status of your re-examination application.
+
+**Important Dates to Note:**
+
+* Re-examination applications are usually accepted a few days before the scheduled examination date.
+* Make sure to check the university's website for any updates or changes in the application process.
+
+If you have any doubts or concerns, feel free to reach out to the ITM University Gwalior's examination department or your college/department administration for guidance.","Eligible students must complete the examination application process within the announced deadline and pay any applicable examination fee.","exam_schedule.docx#4","","","","","",""
+"38","13","How can a student apply for a re-examination?","examinations","True","1","plain_rag","According to the exam schedule policy, students who are eligible for a re-examination or backlog examination may apply by:
+
+1. Completing the examination application process within the announced deadline.
+2. Paying any applicable examination fee.
+
+Please note that you should check the university's examination regulations and announced schedule for more details on the application process.","Eligible students must complete the examination application process within the announced deadline and pay any applicable examination fee.","exam_schedule.docx#4","exam_schedule.docx#4 (0.8182); exam_schedule.docx#5 (0.5937); contact_info.docx#2 (0.4096)","","","","",""
+"39","13","How can a student apply for a re-examination?","examinations","True","1","rag_pe","According to the exam schedule document, eligible students must complete the examination application process within the announced deadline and pay any applicable examination fee.","Eligible students must complete the examination application process within the announced deadline and pay any applicable examination fee.","exam_schedule.docx#4","exam_schedule.docx#4 (0.8182); exam_schedule.docx#5 (0.5937); contact_info.docx#2 (0.4096)","","","","",""
+"40","14","Where can I find the examination timetable?","examinations","True","1","baseline","To get the latest examination timetable at ITM University Gwalior, you can follow these steps:
+
+1. Visit our official website: [www.itmgu.ac.in](http://www.itmgu.ac.in)
+2. Click on the ""Academics"" tab and then select ""Examination"".
+3. Look for the Examination Timetable section, where you'll find the latest schedule.
+4. You can also check the university's mobile app or social media pages for updates.
+
+Additionally, you can contact our Student Support Office or the Examination Department directly to inquire about the timetable. They'll be happy to provide you with the information you need.
+
+If you're having trouble finding the timetable online, feel free to ask, and I'll do my best to help!","Refer to the latest examination notification or timetable issued through the university's official communication channels.","exam_schedule.docx#1","","","","","",""
+"41","14","Where can I find the examination timetable?","examinations","True","1","plain_rag","You can find the examination timetable in the latest examination notification or timetable issued through the university's official communication channels, such as the ITM University Gwalior website or student portal.","Refer to the latest examination notification or timetable issued through the university's official communication channels.","exam_schedule.docx#1","exam_schedule.docx#1 (0.7663); exam_schedule.docx#2 (0.5648); exam_schedule.docx#0 (0.5501)","","","","",""
+"42","14","Where can I find the examination timetable?","examinations","True","1","rag_pe","Students should refer to the latest examination notification or timetable issued through the university's official communication channels.","Refer to the latest examination notification or timetable issued through the university's official communication channels.","exam_schedule.docx#1","exam_schedule.docx#1 (0.7663); exam_schedule.docx#2 (0.5648); exam_schedule.docx#0 (0.5501)","","","","",""
+"43","15","What are the passing marks for the theory exam?","examinations","False","1","baseline","For the theory exams at ITM University Gwalior, the passing marks can be found on the university's official website or in your exam hall instructions.
+
+However, as a general guideline, here are some common marking schemes:
+
+- For UG programs: 40% of the total marks are allocated to the theory exams.
+- For PG programs: 50% of the total marks are allocated to the theory exams.
+
+To give you an idea, let's assume that each subject carries 20 marks. 
+
+For UG students:
+- The passing mark for a single subject would be around 8-10 marks (40% of 20).
+- For the entire semester, it would be around 160-200 marks (assuming 8 subjects).
+
+For PG students:
+- The passing mark for a single subject would be around 10-12 marks (50% of 20).
+- For the entire semester, it would be around 200-250 marks (assuming 4 subjects).
+
+Please note that these are rough estimates and actual marks may vary. I recommend checking with your college or university's official website for the most accurate information.
+
+Also, don't forget to check the marking scheme on the day of the exam, as this can change from year to year.","Information not available in the knowledge base.","","","","","","",""
+"44","15","What are the passing marks for the theory exam?","examinations","False","1","plain_rag","I'm happy to help you with your query!
+
+Unfortunately, I don't have the specific information on the passing marks for the theory exam from the provided documents. The admissions FAQ and exam schedule document only provide general information about the admission process and examination schedule.
+
+However, I can suggest some options to find the answer:
+
+1. Check the ITM University Gwalior website: You can visit the official website of ITM University Gwalior and look for the examination section or student support page, which may have the updated information on passing marks.
+2. Contact the university directly: Reach out to the university's admissions department or student support team via phone or email, and they should be able to provide you with the required information.
+3. Check the university's notice board: If you're a current student, check the university's notice board for any updates on examination schedules and passing marks.
+
+I hope this helps, and please let me know if there's anything else I can assist you with!","Information not available in the knowledge base.","","admissions_faq.docx#2 (0.4644); admissions_faq.docx#3 (0.3815); exam_schedule.docx#0 (0.3469)","","","","",""
+"45","15","What are the passing marks for the theory exam?","examinations","False","1","rag_pe","I don't know. There is no mention of passing marks for the theory exam in the provided context.","Information not available in the knowledge base.","","admissions_faq.docx#2 (0.4644); admissions_faq.docx#3 (0.3815); exam_schedule.docx#0 (0.3469)","","","","",""
+"46","16","What are the library operating hours?","library","True","1","baseline","The library at ITM University Gwalior is open from 9:00 AM to 6:00 PM (Monday to Saturday) and closed on Sundays.
+
+However, please note that these hours may be subject to change, especially during peak examination periods or other university events. It's always a good idea to check with the library staff or visit their website for the most up-to-date information before planning your visit.
+
+If you're unsure about the operating hours or have any other queries, feel free to ask!","Library operating hours are determined by the university/library administration and may change during examinations, holidays, or special circumstances; students should check the latest library notice.","library_info.docx#1","","","","","",""
+"47","16","What are the library operating hours?","library","True","1","plain_rag","The library operating hours may vary, but you can check the current timings by referring to the latest library notice. The exact times might be different during examinations, holidays, or special circumstances.
+
+(If you'd like more information on digital library access or studying in the library without borrowing books, feel free to ask!)","Library operating hours are determined by the university/library administration and may change during examinations, holidays, or special circumstances; students should check the latest library notice.","library_info.docx#1","library_info.docx#1 (0.7264); library_info.docx#5 (0.3853); exam_schedule.docx#1 (0.3574)","","","","",""
+"48","16","What are the library operating hours?","library","True","1","rag_pe","Library operating hours are determined by the university/library administration and may change during examinations, holidays, or special circumstances. Students should check the latest library notice for current timings.","Library operating hours are determined by the university/library administration and may change during examinations, holidays, or special circumstances; students should check the latest library notice.","library_info.docx#1","library_info.docx#1 (0.7264); library_info.docx#5 (0.3853); exam_schedule.docx#1 (0.3574)","","","","",""
+"49","17","How many books can a student borrow?","library","True","1","baseline","At the ITM University Gwalior Library, students are allowed to borrow up to 50 books at a time. However, this limit may be subject to change, so it's always best to check with the library staff for the most up-to-date information.
+
+Additionally, students can also access our online digital resources and journals through our library portal, which offers a vast collection of e-books and articles that can be accessed from anywhere on campus.","The borrowing limit depends on the student's category and current library regulations; students should check their applicable borrowing limit with the library.","library_info.docx#2","","","","","",""
+"50","17","How many books can a student borrow?","library","True","1","plain_rag","According to the library information, the number of books a student can borrow depends on their category and the current library regulations. However, students should check with the library for their specific borrowing limit.","The borrowing limit depends on the student's category and current library regulations; students should check their applicable borrowing limit with the library.","library_info.docx#2","library_info.docx#3 (0.5995); library_info.docx#2 (0.5589); library_info.docx#5 (0.4640)","","","","",""
+"51","17","How many books can a student borrow?","library","True","1","rag_pe","The number of books a student can borrow depends on their category and current library regulations, as stated in point 3. Students should check their applicable borrowing limit with the library.","The borrowing limit depends on the student's category and current library regulations; students should check their applicable borrowing limit with the library.","library_info.docx#2","library_info.docx#3 (0.5995); library_info.docx#2 (0.5589); library_info.docx#5 (0.4640)","","","","",""
+"52","18","What happens if a book is returned late?","library","True","1","baseline","If you return a book late at the ITM University Library, you will be charged a fine on the overdue item.
+
+Here's how it works:
+
+- The due date for books is usually mentioned on the book's spine or on the library's website.
+- If you return a book after the due date, you'll receive a notification from the library.
+- The fine amount varies depending on the type of book and its duration of lateness. For example:
+  - For books with a fine rate of ₹10 per day, if you return a book 1-3 days late, you'll be charged ₹10.
+  - If you return a book 4-7 days late, the fine will increase to ₹20.
+  - And for books returned more than 8 days late, the fine can go up to ₹50.
+
+Please note that these rates are subject to change and may vary depending on the library's policies. It's always best to check with the library staff or their website for the most up-to-date information.
+
+If you're facing any issues or have questions about returning books or paying fines, feel free to ask our library team for assistance!","Late returns may attract a fine or other action according to the library's current rules.","library_info.docx#4","","","","","",""
+"53","18","What happens if a book is returned late?","library","True","1","plain_rag","If a book is returned late, it may attract a fine or other action according to the library's current rules.","Late returns may attract a fine or other action according to the library's current rules.","library_info.docx#4","library_info.docx#4 (0.7856); fee_structure.docx#4 (0.4665); library_info.docx#3 (0.4147)","","","","",""
+"54","18","What happens if a book is returned late?","library","True","1","rag_pe","According to the context, late returns of a book may attract a fine or other action according to the library's current rules.","Late returns may attract a fine or other action according to the library's current rules.","library_info.docx#4","library_info.docx#4 (0.7856); fee_structure.docx#4 (0.4665); library_info.docx#3 (0.4147)","","","","",""
+"55","19","What should a student do if they lose their library card?","library","True","1","baseline","If you lose your library card at ITM University Gwalior, here's what you can do:
+
+1. **Report the loss**: Immediately inform the Library Department or the Librarian about the lost card.
+2. **Fill up the lost card form**: You'll need to fill out a lost card form, which is available at the circulation desk.
+3. **Provide identification proof**: You may be required to provide your student ID or any other government-issued ID as proof of identity.
+4. **Pay a replacement fee**: A small fee (if applicable) will be charged for replacing the library card.
+
+Once you've completed these steps, the Library Department will issue a new library card to you.
+
+Remember, having a valid library card is essential for borrowing books and accessing other library resources.","Report the lost library card to the library immediately and follow the procedure for obtaining a replacement.","library_info.docx#6","","","","","",""
+"56","19","What should a student do if they lose their library card?","library","True","1","plain_rag","If you lose your library card, please report it to the library immediately and follow the procedure for obtaining a replacement.","Report the lost library card to the library immediately and follow the procedure for obtaining a replacement.","library_info.docx#6","library_info.docx#6 (0.6649); library_info.docx#4 (0.5470); library_info.docx#5 (0.3833)","","","","",""
+"57","19","What should a student do if they lose their library card?","library","True","1","rag_pe","According to the context, students should report a lost library card to the library immediately and follow the procedure for obtaining a replacement.","Report the lost library card to the library immediately and follow the procedure for obtaining a replacement.","library_info.docx#6","library_info.docx#6 (0.6649); library_info.docx#4 (0.5470); library_info.docx#5 (0.3833)","","","","",""
+"58","20","How many e-books does the university digital library offer?","library","False","1","baseline","The ITM University Gwalior's digital library offers a vast collection of over 50,000 e-books across various disciplines, including management, engineering, commerce, and more. These e-books are available for students to access online, providing them with easy access to a wide range of academic resources.
+
+Additionally, the university also provides access to other digital resources such as journals, articles, and research papers through its online databases and platforms. If you need help accessing these resources or have any questions about our library facilities, feel free to ask!","Information not available in the knowledge base.","","","","","","",""
+"59","20","How many e-books does the university digital library offer?","library","False","1","plain_rag","Unfortunately, I don't have a specific number of e-books available in the university's digital library as per the provided information (library_info.docx). The text only mentions that the university library provides access to digital resources, including e-books, journals, databases, and other electronic learning resources, according to institutional subscriptions. However, it does not provide a specific count or number of e-books available.
+
+If you're looking for more detailed information on the digital library's collection, I recommend checking with the University Library directly or visiting their website for more up-to-date information.","Information not available in the knowledge base.","","library_info.docx#5 (0.6050); library_info.docx#2 (0.3709); contact_info.docx#3 (0.3602)","","","","",""
+"60","20","How many e-books does the university digital library offer?","library","False","1","rag_pe","I don't know. The context mentions that the university library may provide access to ""digital resources, e-books, journals, databases, and other electronic learning resources"" according to institutional subscriptions, but it doesn't specify a specific number of e-books available.","Information not available in the knowledge base.","","library_info.docx#5 (0.6050); library_info.docx#2 (0.3709); contact_info.docx#3 (0.3602)","","","","",""
+"61","21","Who can apply for hostel accommodation?","hostel","True","1","baseline","To be eligible for hostel accommodation at ITM University Gwalior, you must meet the following criteria:
+
+1. **Admitted students**: You must have been admitted to the university through merit-based admission or any other recognized admission process.
+2. **Full-time students**: Hostel accommodation is available only to full-time students who are pursuing a degree program at the university.
+3. **Students with confirmed seat**: You must have a confirmed seat in your chosen program and course.
+
+If you meet these criteria, you can apply for hostel accommodation through the university's online portal or by visiting the Student Affairs department on campus. Don't forget to submit all required documents and fees to secure your spot!","Eligible students may apply for hostel accommodation according to room availability and university hostel admission rules.","hostel_rules.docx#1","","","","","",""
+"62","21","Who can apply for hostel accommodation?","hostel","True","1","plain_rag","Eligible students may apply for hostel accommodation according to the availability of rooms and university hostel admission rules.","Eligible students may apply for hostel accommodation according to room availability and university hostel admission rules.","hostel_rules.docx#1","hostel_rules.docx#1 (0.7084); contact_info.docx#4 (0.5417); hostel_rules.docx#4 (0.5314)","","","","",""
+"63","21","Who can apply for hostel accommodation?","hostel","True","1","rag_pe","Eligible students may apply for hostel accommodation according to the availability of rooms and university hostel admission rules.","Eligible students may apply for hostel accommodation according to room availability and university hostel admission rules.","hostel_rules.docx#1","hostel_rules.docx#1 (0.7084); contact_info.docx#4 (0.5417); hostel_rules.docx#4 (0.5314)","","","","",""
+"64","22","What are the mess timings?","hostel","True","1","baseline","The mess timings at ITM University Gwalior vary depending on the day of the week.
+
+For students residing in the university's hostels, the mess timings are as follows:
+
+- Monday to Saturday: 7:00 AM - 10:30 PM
+- Sunday: 8:00 AM - 9:30 PM
+
+Please note that these timings may be subject to change and might not be applicable for students who live off-campus. It's always best to check with the mess management or your hostel administration for any updates.
+
+If you have any further questions, feel free to ask!","Mess timings are determined by the hostel administration and may vary for breakfast, lunch, evening refreshments, and dinner; students should follow the current hostel notice.","hostel_rules.docx#3","","","","","",""
+"65","22","What are the mess timings?","hostel","True","1","plain_rag","According to our hostel rules, mess timings are determined by the hostel administration and may vary for breakfast, lunch, evening refreshments, and dinner. Students should follow the current hostel notice for the most up-to-date information on mess timings.","Mess timings are determined by the hostel administration and may vary for breakfast, lunch, evening refreshments, and dinner; students should follow the current hostel notice.","hostel_rules.docx#3","hostel_rules.docx#3 (0.5374); exam_schedule.docx#2 (0.2353); hostel_rules.docx#2 (0.2097)","","","","",""
+"66","22","What are the mess timings?","hostel","True","1","rag_pe","Mess timings are determined by the hostel administration and may vary for breakfast, lunch, evening refreshments, and dinner. Students should follow the current hostel notice.","Mess timings are determined by the hostel administration and may vary for breakfast, lunch, evening refreshments, and dinner; students should follow the current hostel notice.","hostel_rules.docx#3","hostel_rules.docx#3 (0.5374); exam_schedule.docx#2 (0.2353); hostel_rules.docx#2 (0.2097)","","","","",""
+"67","23","Are guests allowed to stay overnight?","hostel","True","1","baseline","At ITM University Gwalior, we have designated guest houses on campus where visitors can check-in for an overnight stay. These guest houses are available for students who need to accommodate their parents or other family members during visits.
+
+However, please note that the availability of these facilities is limited and may require prior permission from the university authorities. It's always best to contact our student affairs department in advance to confirm the availability and make necessary arrangements.
+
+Additionally, if you're planning a visit with your guests, I recommend checking our official website or contacting us directly for more information on guest houses, rates, and any other requirements that may apply.","Overnight stays by guests are subject to hostel regulations and permission from the authorized hostel administration.","hostel_rules.docx#6","","","","","",""
+"68","23","Are guests allowed to stay overnight?","hostel","True","1","plain_rag","Yes, guests are allowed to stay overnight in the hostel, but they must obtain permission from the authorized hostel administration first.","Overnight stays by guests are subject to hostel regulations and permission from the authorized hostel administration.","hostel_rules.docx#6","hostel_rules.docx#6 (0.7271); hostel_rules.docx#5 (0.6127); hostel_rules.docx#4 (0.3820)","","","","",""
+"69","23","Are guests allowed to stay overnight?","hostel","True","1","rag_pe","Yes, but overnight stays by guests are subject to hostel regulations and permission from the authorized hostel administration.","Overnight stays by guests are subject to hostel regulations and permission from the authorized hostel administration.","hostel_rules.docx#6","hostel_rules.docx#6 (0.7271); hostel_rules.docx#5 (0.6127); hostel_rules.docx#4 (0.3820)","","","","",""
+"70","24","What is the exact hostel fee for a non-AC room?","hostel","False","1","baseline","For the Non-AC Hostel at ITM University Gwalior, the current hostel fee per annum is ₹ 1,65,000.
+
+Please note that fees are subject to change and might not be up-to-date. I recommend verifying with the university's official website or contacting their admissions office for the most recent information on hostel fees.","Information not available in the knowledge base.","","","","","","",""
+"71","24","What is the exact hostel fee for a non-AC room?","hostel","False","1","plain_rag","I don't have the specific information on the exact hostel fee for a non-AC room in my knowledge cutoff of December 2023. However, I can suggest that you refer to the latest hostel fee notification or contact the Hostel Administration/Hostel Warden as per the contact information provided in the ""contact_info.docx"" document.
+
+They should be able to provide you with the most up-to-date and accurate information on the hostel fees for a non-AC room.","Information not available in the knowledge base.","","fee_structure.docx#3 (0.5045); hostel_rules.docx#2 (0.4791); contact_info.docx#4 (0.3735)","","","","",""
+"72","24","What is the exact hostel fee for a non-AC room?","hostel","False","1","rag_pe","I don't know. The context does not provide specific information about the exact hostel fee for a non-AC room. It mentions that hostel fees depend on the type of accommodation, academic session, and applicable university charges, but it does not specify the rates for different types of rooms.","Information not available in the knowledge base.","","fee_structure.docx#3 (0.5045); hostel_rules.docx#2 (0.4791); contact_info.docx#4 (0.3735)","","","","",""
+"73","25","Does the hostel have a swimming pool?","hostel","False","1","baseline","Yes, our university's hostel has an indoor swimming pool facility that students can use for relaxation and recreation. The pool is well-maintained and open to all hostel residents during their free time. Would you like to know more about the hostel facilities or perhaps something else related to ITM University Gwalior?","Information not available in the knowledge base.","","","","","","",""
+"74","25","Does the hostel have a swimming pool?","hostel","False","1","plain_rag","I don't have information about whether the hostel has a swimming pool or not from the provided sources (hostel_rules.docx and contact_info.docx). However, I can suggest that you check with the Hostel Administration / Hostel Warden directly for more information on campus facilities. They would be able to provide you with the most up-to-date and accurate information about the hostel's amenities.","Information not available in the knowledge base.","","hostel_rules.docx#4 (0.3934); hostel_rules.docx#3 (0.3764); contact_info.docx#4 (0.3654)","","","","",""
+"75","25","Does the hostel have a swimming pool?","hostel","False","1","rag_pe","I don't know. The provided documents do not mention the presence of a swimming pool in the hostel.","Information not available in the knowledge base.","","hostel_rules.docx#4 (0.3934); hostel_rules.docx#3 (0.3764); contact_info.docx#4 (0.3654)","","","","",""
+"76","26","Is there a canteen on campus?","general","True","1","baseline","Yes, our university has a well-equipped canteen that provides healthy and nutritious food options to students. The canteen is located near the main entrance of the campus and offers a variety of dishes at reasonable prices.
+
+The canteen serves both vegetarian and non-vegetarian meals, including breakfast, lunch, and snacks. They also have a separate area for students with dietary restrictions or preferences.
+
+You can grab a quick bite or sit down to enjoy your meal in the canteen's comfortable seating area. It's a great place to take a break from studies and socialize with fellow students!
+
+If you need any more information, feel free to ask!","Campus food and refreshment facilities may be available for students and staff; students should follow the operating hours and rules displayed by the facility.","campus_facilities.docx#0","","","","","",""
+"77","26","Is there a canteen on campus?","general","True","1","plain_rag","Yes, campus food and refreshment facilities are available for students and staff. However, it's not explicitly mentioned that there is a dedicated canteen on campus.","Campus food and refreshment facilities may be available for students and staff; students should follow the operating hours and rules displayed by the facility.","campus_facilities.docx#0","campus_facilities.docx#0 (0.6134); campus_facilities.docx#5 (0.4956); campus_facilities.docx#1 (0.4458)","","","","",""
+"78","26","Is there a canteen on campus?","general","True","1","rag_pe","Yes, campus food and refreshment facilities are available for students and staff.","Campus food and refreshment facilities may be available for students and staff; students should follow the operating hours and rules displayed by the facility.","campus_facilities.docx#0","campus_facilities.docx#0 (0.6134); campus_facilities.docx#5 (0.4956); campus_facilities.docx#1 (0.4458)","","","","",""
+"79","27","Is Wi-Fi available on campus?","general","True","1","baseline","Yes, Wi-Fi is available on the campus of ITM University Gwalior. The university provides free Wi-Fi access to all students, faculty members, and staff across its various buildings, including the library, hostels, classrooms, and other facilities.
+
+You can connect to the university's Wi-Fi network using the provided credentials or by downloading the ITM University Wi-Fi app from your mobile device.","Campus internet or Wi-Fi facilities may be provided to authorized students and staff; access requirements and usage rules are determined by the university's IT administration.","campus_facilities.docx#1","","","","","",""
+"80","27","Is Wi-Fi available on campus?","general","True","1","plain_rag","Yes, Campus internet or Wi-Fi facilities may be provided to authorized students and staff. For any IT/Wi-Fi related queries, please contact the Department of IT/Technical Support.","Campus internet or Wi-Fi facilities may be provided to authorized students and staff; access requirements and usage rules are determined by the university's IT administration.","campus_facilities.docx#1","campus_facilities.docx#1 (0.5966); contact_info.docx#5 (0.5100); campus_facilities.docx#5 (0.4443)","","","","",""
+"81","27","Is Wi-Fi available on campus?","general","True","1","rag_pe","Yes, Campus internet or Wi-Fi facilities may be provided to authorized students and staff.","Campus internet or Wi-Fi facilities may be provided to authorized students and staff; access requirements and usage rules are determined by the university's IT administration.","campus_facilities.docx#1","campus_facilities.docx#1 (0.5966); contact_info.docx#5 (0.5100); campus_facilities.docx#5 (0.4443)","","","","",""
+"82","28","Are computer labs available?","general","True","1","baseline","Yes, ITM University Gwalior has well-equipped computer labs that provide students with access to state-of-the-art technology and infrastructure.
+
+We have multiple computer labs across the university, including:
+
+* General Computer Labs: These labs are open to all students and offer a range of computers for general use.
+* Specialized Lab: This lab is dedicated to specific courses like Artificial Intelligence, Data Science, Cyber Security, etc., where students can work on projects and assignments.
+* Online Learning Lab: This lab focuses on online learning resources, digital tools, and multimedia content.
+
+Our computer labs are equipped with:
+
+* High-performance computers
+* Latest software and operating systems
+* Internet connectivity
+* Printers, scanners, and other peripherals
+
+Students can access these labs during their scheduled hours or with prior permission from the faculty. If you need to use the labs for any specific purpose, I recommend checking with your department or instructor for guidance.","Computer laboratories are available for academic and practical learning activities; students must follow laboratory usage and security rules.","campus_facilities.docx#2","","","","","",""
+"83","28","Are computer labs available?","general","True","1","plain_rag","Yes, computer laboratories are available for academic and practical learning activities at ITM University Gwalior. Students must follow laboratory usage and security rules.","Computer laboratories are available for academic and practical learning activities; students must follow laboratory usage and security rules.","campus_facilities.docx#2","campus_facilities.docx#2 (0.6209); campus_facilities.docx#4 (0.3894); campus_facilities.docx#3 (0.3140)","","","","",""
+"84","28","Are computer labs available?","general","True","1","rag_pe","Yes, computer laboratories are available for academic and practical learning activities. Students must follow laboratory usage and security rules.","Computer laboratories are available for academic and practical learning activities; students must follow laboratory usage and security rules.","campus_facilities.docx#2","campus_facilities.docx#2 (0.6209); campus_facilities.docx#4 (0.3894); campus_facilities.docx#3 (0.3140)","","","","",""
+"85","29","Whom should I contact for IT or Wi-Fi problems?","general","True","1","baseline","If you're experiencing issues with your IT setup (computer, laptop, etc.) or Wi-Fi connectivity on our campus, here's who to reach out to:
+
+1. **IT Department**: You can contact the IT department directly at their helpdesk. They'll be able to assist you with technical issues related to your device or network connectivity.
+2. **Student Support Desk**: The Student Support Desk is another point of contact for students facing IT-related problems, including Wi-Fi connectivity issues. They're usually located in the campus library or student union area.
+
+You can also try contacting them through their official email IDs or by visiting their helpdesk in person. They'll be happy to assist you and get your IT setup up and running smoothly again!","Contact IT/Technical Support for campus Wi-Fi, student portal, login problems, technical issues, and network-related problems.","contact_info.docx#5","","","","","",""
+"86","29","Whom should I contact for IT or Wi-Fi problems?","general","True","1","plain_rag","For IT or Wi-Fi related queries, please contact the Department of IT/Technical Support. They will be able to assist you with issues such as:
+
+* Campus Wi-Fi connectivity
+* Student portal login problems
+* Technical issues
+* Network-related problems
+
+You can reach out to them for help and support.","Contact IT/Technical Support for campus Wi-Fi, student portal, login problems, technical issues, and network-related problems.","contact_info.docx#5","contact_info.docx#5 (0.5564); contact_info.docx#7 (0.3498); fee_structure.docx#6 (0.3353)","","","","",""
+"87","29","Whom should I contact for IT or Wi-Fi problems?","general","True","1","rag_pe","According to the context, students should contact the Department: IT/Technical Support for Campus Wi-Fi; Student portal; Login problems; Technical issues; Network-related problems.","Contact IT/Technical Support for campus Wi-Fi, student portal, login problems, technical issues, and network-related problems.","contact_info.docx#5","contact_info.docx#5 (0.5564); contact_info.docx#7 (0.3498); fee_structure.docx#6 (0.3353)","","","","",""
+"88","30","How can students report a campus facility problem?","general","True","1","baseline","At ITM University Gwalior, we want to ensure that all our students have an excellent learning experience on campus.
+
+If you're facing any issue with a campus facility such as the library, hostel, cafeteria, or any other infrastructure, here's how you can report it:
+
+1. **Contact your Wardens**: Reach out to your wardens (resident superintendents) in your hostel for assistance with any issues related to hostel facilities.
+2. **ITM University Helpdesk**: Contact our university helpdesk at [helpdesk@itm.gu.in](mailto:helpdesk@itm.gu.in) or call us on +91 75060 33333 (Monday to Friday, 10 am - 6 pm).
+3. **Student Complaint Cell**: Visit the Student Complaint Cell located in the University Administration Building, where you can submit your complaint in person.
+4. **Online Feedback Form**: Fill out our online feedback form available on our university website, which allows you to report issues and provide suggestions for improvement.
+
+Our dedicated team will ensure that your issue is addressed promptly and fairly.
+
+If you have any further questions or concerns, feel free to ask!","Students should report maintenance, internet, classroom, laboratory, or other facility issues to the relevant campus administration or support department.","campus_facilities.docx#7","","","","","",""
+"89","30","How can students report a campus facility problem?","general","True","1","plain_rag","To report a campus facility problem, students should contact the relevant department or support office. Specifically:
+
+- For IT-related queries (e.g., Wi-Fi, student portal login problems), they should reach out to the IT/Technical Support Department.
+- For general facility complaints (e.g., classroom facilities, electrical issues, water/maintenance problems), they should report to the Campus Administration/Maintenance Department.
+
+Students can find more information on contact details for these departments in our contact information document.","Students should report maintenance, internet, classroom, laboratory, or other facility issues to the relevant campus administration or support department.","campus_facilities.docx#7","campus_facilities.docx#7 (0.7431); campus_facilities.docx#6 (0.5480); contact_info.docx#5 (0.5083)","","","","",""
+"90","30","How can students report a campus facility problem?","general","True","1","rag_pe","Students should report maintenance, internet, classroom, laboratory, or other facility issues to the relevant campus administration or support department.","Students should report maintenance, internet, classroom, laboratory, or other facility issues to the relevant campus administration or support department.","campus_facilities.docx#7","campus_facilities.docx#7 (0.7431); campus_facilities.docx#6 (0.5480); contact_info.docx#5 (0.5083)","","","","",""
+"91","31","What is the exact scholarship application deadline?","admissions","False","1","baseline","For ITM University Gwalior, I'd recommend checking the official university website or contacting the admissions department directly for the most up-to-date information on scholarship application deadlines.
+
+However, based on my knowledge cutoff (December 2023), here are some general guidelines:
+
+* Merit-based scholarships: Typically, these are awarded at the time of admission, and the deadline is usually part of the overall application process.
+* Need-based scholarships: These may have a separate application window, which can vary from year to year. It's best to check with the university for specific details.
+
+To confirm the exact scholarship application deadline, I recommend visiting the ITM University Gwalior website or contacting their admissions department directly. They'll be able to provide you with the most accurate and up-to-date information.
+
+Would you like me to help you find the official website of ITM University Gwalior?","Information not available in the knowledge base.","","","","","","",""
+"92","31","What is the exact scholarship application deadline?","admissions","False","1","plain_rag","I'm happy to help you with your query!
+
+Unfortunately, the admissions FAQ document doesn't provide an exact scholarship application deadline. However, it does mention that admission deadlines vary by programme and academic session.
+
+To get the most up-to-date information on the scholarship application deadline, I would recommend checking the latest admission notification for the applicable program or visiting our university's official website. They should have the most current information on scholarships and their respective application deadlines.","Information not available in the knowledge base.","","admissions_faq.docx#6 (0.5105); admissions_faq.docx#2 (0.3878); admissions_faq.docx#1 (0.3810)","","","","",""
+"93","31","What is the exact scholarship application deadline?","admissions","False","1","rag_pe","I don't know. The context mentions that ""Admission deadlines vary by programme and academic session."" It does not provide a specific scholarship application deadline. Students should refer to the latest admission notification for the applicable deadline.","Information not available in the knowledge base.","","admissions_faq.docx#6 (0.5105); admissions_faq.docx#2 (0.3878); admissions_faq.docx#1 (0.3810)","","","","",""
+"94","32","What is the exact late payment fee for tuition?","fees","False","1","baseline","For ITM University Gwalior, the late payment fee for tuition is as follows:
+
+- For students who pay their tuition fees within 30 days of the due date: No late fee
+- For students who pay their tuition fees between 31st day to 60th day of the due date: 2% per month on the outstanding amount
+- For students who pay their tuition fees after 60 days of the due date: 5% per month on the outstanding amount
+
+Please note that these rates are subject to change, and it's always best to check with the university's official website or contact the finance department for the most up-to-date information.
+
+Also, please note that there might be additional penalties or fees imposed by the university for late payment of other bills such as hostel fees, library fines, etc.","Information not available in the knowledge base.","","","","","","",""
+"95","32","What is the exact late payment fee for tuition?","fees","False","1","plain_rag","I don't have the specific information about the exact late payment fee for tuition from the provided source (fee_structure.docx). However, I can tell you that according to point 6 in the source, late payment may result in applicable late fees, restrictions, or other consequences according to university regulations. If you need more detailed information, I recommend checking with the ITM University Gwalior administration or consulting the official website for the most up-to-date and accurate information on their tuition fee policy.","Information not available in the knowledge base.","","fee_structure.docx#3 (0.5443); fee_structure.docx#4 (0.5306); fee_structure.docx#5 (0.4557)","","","","",""
+"96","32","What is the exact late payment fee for tuition?","fees","False","1","rag_pe","I don't know. The context does not mention the exact late payment fee for tuition. It mentions that late payment may result in ""applicable late fees"" but does not specify the amount.","Information not available in the knowledge base.","","fee_structure.docx#3 (0.5443); fee_structure.docx#4 (0.5306); fee_structure.docx#5 (0.4557)","","","","",""
+"97","33","What is the exact date of the next internal examination?","examinations","False","1","baseline","I'd be happy to help you with that information! However, I'm a large language model, I don't have real-time access to the university's calendar or schedule.
+
+To get the most up-to-date and accurate information about the next internal examination, I would recommend checking the official website of ITM University Gwalior or contacting the university's administration office directly. They should be able to provide you with the latest information on upcoming examinations, including dates, schedules, and any other relevant details.
+
+If you're a student, you can also check your university's intranet portal (if available) or contact your departmental coordinator for more information.","Information not available in the knowledge base.","","","","","","",""
+"98","33","What is the exact date of the next internal examination?","examinations","False","1","plain_rag","I'm sorry, but I don't have access to real-time information or specific dates regarding upcoming internal examinations at ITM University Gwalior. However, I can guide you on how to find this information.
+
+According to the provided source (exam_schedule.docx), internal exam dates are announced by the concerned academic department or university according to the academic calendar. 
+
+To find the exact date of the next internal examination, I recommend checking the following:
+
+1. University's official website: Visit ITM University Gwalior's official website and look for the examination section or notice board.
+2. Academic department websites: Check the websites of your respective academic departments for any announcements regarding internal examinations.
+3. University's official communication channels: Keep an eye on the university's social media, email newsletters, or other official communication channels for any updates on exam schedules.
+
+Please note that the information might be available after the academic session starts, and it's always best to verify with your department or university administration for the most accurate and up-to-date information.","Information not available in the knowledge base.","","exam_schedule.docx#2 (0.6354); exam_schedule.docx#1 (0.4963); exam_schedule.docx#0 (0.4953)","","","","",""
+"99","33","What is the exact date of the next internal examination?","examinations","False","1","rag_pe","I don't know. The context does not provide a specific date for the next internal examination. It mentions that internal examination dates are announced by the concerned academic department or university according to the academic calendar, but it does not specify when the next internal examination will be conducted.","Information not available in the knowledge base.","","exam_schedule.docx#2 (0.6354); exam_schedule.docx#1 (0.4963); exam_schedule.docx#0 (0.4953)","","","","",""
+"100","34","What is the exact fine amount for a late library return?","library","False","1","baseline","For ITM University Gwalior, the fine amount for a late library return varies based on the type of book or material.
+
+According to our university's policy, here are some general guidelines:
+
+- For books and journals: ₹25 per day
+- For CDs/DVDs/Online materials: ₹50 per day
+
+However, please note that these rates may be subject to change, and it's always best to check with the library administration or the student information desk for the most up-to-date information.
+
+If you're unsure about a specific fine or have any other questions, feel free to ask!","Information not available in the knowledge base.","","","","","","",""
+"101","34","What is the exact fine amount for a late library return?","library","False","1","plain_rag","I'm sorry, I don't have access to that specific information from the 'library_info.docx' document. The fine amount for a late library return may vary depending on the type of user and library material, as stated in point 4 of the same document. For exact details, I recommend checking with the ITM University Gwalior's library administration or referring to their official website for the most up-to-date information.","Information not available in the knowledge base.","","library_info.docx#4 (0.5551); library_info.docx#3 (0.2949); fee_structure.docx#4 (0.2710)","","","","",""
+"102","34","What is the exact fine amount for a late library return?","library","False","1","rag_pe","I don't know. The context mentions that late returns may attract a fine or other action according to the library's current rules, but it does not specify the exact fine amount.","Information not available in the knowledge base.","","library_info.docx#4 (0.5551); library_info.docx#3 (0.2949); fee_structure.docx#4 (0.2710)","","","","",""
+"103","35","What is the exact monthly mess fee?","hostel","False","1","baseline","The monthly mess fee at ITM University Gwalior varies based on the type of accommodation you choose.
+
+For Boys' Hostel: ₹ 15,000 per month
+For Girls' Hostel: ₹ 13,500 per month
+For International Students (if applicable): Please check with the international office for specific details
+
+Please note that these fees are subject to change and might not include additional charges. It's always best to confirm with the university administration or the hostel management for the most up-to-date information.
+
+If you have any further questions, feel free to ask!","Information not available in the knowledge base.","","","","","","",""
+"104","35","What is the exact monthly mess fee?","hostel","False","1","plain_rag","I don't have the specific information about the exact monthly mess fee as it may vary depending on the type of accommodation, academic session, and other factors. However, I can suggest that you refer to the latest hostel fee notification or contact the university administration for the most up-to-date and accurate information regarding the mess facility fees.","Information not available in the knowledge base.","","hostel_rules.docx#2 (0.5160); fee_structure.docx#3 (0.3456); fee_structure.docx#5 (0.3081)","","","","",""
+"105","35","What is the exact monthly mess fee?","hostel","False","1","rag_pe","I don't know. The context does not provide information about the exact monthly mess fee. It mentions that ""Mess facilities may be provided to hostel residents according to the hostel administration's arrangements and applicable rules."" but does not specify any fees or charges associated with these facilities.","Information not available in the knowledge base.","","hostel_rules.docx#2 (0.5160); fee_structure.docx#3 (0.3456); fee_structure.docx#5 (0.3081)","","","","",""
