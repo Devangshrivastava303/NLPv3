@@ -1,18 +1,49 @@
 # NLPv3 - RAG-Based College FAQ Chatbot
 
-A CLI-based chatbot that uses Retrieval-Augmented Generation (RAG) to answer student queries about college admissions, fees, exams, library, hostel, and campus facilities. It retrieves relevant information from a curated knowledge base and generates answers using an LLM via Ollama.
+A chatbot that uses Retrieval-Augmented Generation (RAG) to answer student queries about college admissions, fees, exams, library, hostel, and campus facilities. It retrieves relevant information from a curated knowledge base and generates answers using an LLM via Ollama. The project includes both a terminal interface and a Streamlit demo UI.
+
+## Quick demo with Docker
+
+Requirements: Docker Desktop with Docker Compose and enough free disk space for the Ollama model.
+
+```bash
+docker compose up --build
+```
+
+Open **http://localhost:8501**.
+
+On the first start, the stack:
+
+1. Starts an Ollama container.
+2. Pulls `llama3.2` into a persistent Docker volume.
+3. Builds the FAISS index if it is missing.
+4. Starts the Streamlit UI.
+
+Later starts reuse the cached model and index. Stop the stack with `docker compose down`. To also delete the cached Ollama model, run `docker compose down -v`.
+
+The app container waits for Ollama, then pulls the model automatically. You do not need to run `ollama pull` on the host. The first build installs CPU PyTorch and downloads the embedding model, and the first run downloads `llama3.2`, so both can take several minutes. Use `docker compose logs -f app` to follow startup progress.
+
+### Optional GPU
+
+If Docker is configured with the NVIDIA container toolkit, uncomment the `deploy` block under the `ollama` service in `docker-compose.yml` to enable GPU acceleration.
 
 ## Project Structure
 
 ```
 NLPv3/
+├── app/
+│   └── streamlit_app.py        # Streamlit demo UI
 ├── data/
 │   ├── raw/                     # Source documents (DOCX, PDF, TXT, HTML, MD)
 │   └── output/
 │       └── chunks.json          # Processed text chunks
+├── docker/
+│   ├── entrypoint.sh            # Container bootstrap
+│   └── wait_for_ollama.py       # Waits for Ollama and pulls llama3.2
 ├── src/
 │   ├── text_processor.py        # Document extraction, cleaning, chunking
 │   ├── rag_engine.py            # FAISS indexing, retrieval, LLM generation
+│   ├── chat_service.py          # UI-facing baseline/plain-RAG/RAG+PE service
 │   └── evaluate.py              # Runs baseline, plain-RAG and RAG+PE evaluation
 ├── notebooks/
 │   └── evaluation.ipynb         # Label responses + generate Table I
@@ -27,6 +58,10 @@ NLPv3/
 │   └── labels.json             # Human labels per condition
 ├── models/
 │   └── faiss_index/             # Generated FAISS vector index
+├── .streamlit/
+│   └── config.toml              # UI theme and server settings
+├── Dockerfile
+├── docker-compose.yml
 ├── requirements.txt
 └── README.md
 ```
@@ -81,6 +116,16 @@ Generates `models/faiss_index/index.faiss` and `chunks.pkl`.
 ```bash
 python src/rag_engine.py query "What are the admission requirements?"
 ```
+
+### Demo UI
+
+The Streamlit UI lets you switch between the three conditions, choose top-k, and inspect retrieved sources with similarity scores and timings.
+
+```bash
+streamlit run app/streamlit_app.py
+```
+
+The UI expects Ollama to be running locally with `llama3.2` pulled. To run the whole stack without a local Ollama install, use `docker compose up --build` as described above.
 
 ## Evaluation (three conditions)
 

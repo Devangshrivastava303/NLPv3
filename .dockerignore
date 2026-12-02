@@ -1,0 +1,12 @@
+.git
+.gitignore
+.vscode
+venv
+.venv
+__pycache__
+*.pyc
+*.pyo
+notebooks
+evaluation
+state
+*.log
