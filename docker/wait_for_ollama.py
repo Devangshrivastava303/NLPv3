@@ -6,8 +6,9 @@ import ollama
 
 HOST = os.getenv("OLLAMA_HOST", "http://ollama:11434")
 MODEL = os.getenv("OLLAMA_MODEL", "llama3.2")
-WAIT_ATTEMPTS = 60
-WAIT_SECONDS = 3
+WAIT_ATTEMPTS = int(os.getenv("OLLAMA_WAIT_ATTEMPTS", "60"))
+WAIT_SECONDS = int(os.getenv("OLLAMA_WAIT_SECONDS", "3"))
+PULL_MODEL = os.getenv("OLLAMA_PULL_MODEL", "1").lower() not in {"0", "false", "no"}
 
 
 def model_names(client: ollama.Client) -> list:
@@ -42,6 +43,10 @@ def main() -> None:
                 print(f"Ollama ready; {MODEL} is available.", flush=True)
                 return
             print(f"Ollama ready; {MODEL} is not installed yet.", flush=True)
+            if not PULL_MODEL:
+                print("Waiting for the Ollama service to install it...", flush=True)
+                time.sleep(WAIT_SECONDS)
+                continue
             pull_model()
             names = model_names(client)
             if has_model(names, MODEL):
