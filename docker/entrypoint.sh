@@ -13,10 +13,16 @@ if [ ! -f models/faiss_index/index.faiss ] || [ ! -f models/faiss_index/chunks.p
   python src/rag_engine.py build
 fi
 
-python docker/wait_for_ollama.py
+if [ "${START_APP_BEFORE_OLLAMA:-0}" = "1" ]; then
+  python docker/wait_for_ollama.py &
+else
+  python docker/wait_for_ollama.py
+fi
+
+PORT="${PORT:-8501}"
 
 exec streamlit run app/streamlit_app.py \
   --server.address=0.0.0.0 \
-  --server.port=8501 \
+  --server.port="$PORT" \
   --server.headless=true \
   --browser.gatherUsageStats=false

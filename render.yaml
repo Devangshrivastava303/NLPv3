@@ -1,0 +1,52 @@
+services:
+  - type: pserv
+    name: nlpv3-ollama
+    runtime: docker
+    region: singapore
+    plan: 2c-8g
+    dockerfilePath: Dockerfile.ollama
+    dockerContext: .
+    autoDeployTrigger: commit
+    previews:
+      generation: "off"
+    envVars:
+      - key: OLLAMA_HOST
+        value: 0.0.0.0:11434
+      - key: OLLAMA_MODEL
+        value: llama3.2
+      - key: PORT
+        value: "11434"
+    disk:
+      name: ollama-data
+      mountPath: /root/.ollama
+      sizeGB: 10
+
+  - type: web
+    name: nlpv3
+    runtime: docker
+    region: singapore
+    plan: 1c-2g
+    dockerfilePath: Dockerfile
+    dockerContext: .
+    healthCheckPath: /_stcore/health
+    autoDeployTrigger: commit
+    previews:
+      generation: "off"
+    envVars:
+      - key: OLLAMA_HOST
+        fromService:
+          type: pserv
+          name: nlpv3-ollama
+          property: hostport
+      - key: OLLAMA_MODEL
+        value: llama3.2
+      - key: OLLAMA_TEMPERATURE
+        value: "0.3"
+      - key: START_APP_BEFORE_OLLAMA
+        value: "1"
+      - key: OLLAMA_PULL_MODEL
+        value: "0"
+      - key: OLLAMA_WAIT_ATTEMPTS
+        value: "360"
+      - key: OLLAMA_WAIT_SECONDS
+        value: "5"
